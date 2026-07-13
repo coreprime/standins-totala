@@ -1,0 +1,4856 @@
+{
+ "decalMaxWU": 15,
+ "features": {
+  "acidmetal1": {
+   "height": 0,
+   "sprite": "acidmetal_gaf_acidmetal01",
+   "tier": "decal"
+  },
+  "acidmetal2": {
+   "height": 0,
+   "sprite": "acidmetal_gaf_acidmetal02",
+   "tier": "decal"
+  },
+  "acidmetal3": {
+   "height": 0,
+   "sprite": "acidmetal_gaf_acidmetal03",
+   "tier": "decal"
+  },
+  "acidplant01": {
+   "height": 180,
+   "sprite": "acidplant_gaf_acidplant01",
+   "tier": "billboard"
+  },
+  "acidplant01b": {
+   "height": 180,
+   "sprite": "acidplant_gaf_acidplant01b",
+   "tier": "billboard"
+  },
+  "acidplant02": {
+   "height": 220,
+   "model": "acidplant_gaf_acidplant02",
+   "tier": "model3d"
+  },
+  "acidplant02b": {
+   "height": 220,
+   "model": "acidplant_gaf_acidplant02b",
+   "tier": "model3d"
+  },
+  "acidplant03": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant03",
+   "tier": "billboard"
+  },
+  "acidplant03b": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant03b",
+   "tier": "billboard"
+  },
+  "acidplant04": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant04",
+   "tier": "billboard"
+  },
+  "acidplant04b": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant04b",
+   "tier": "billboard"
+  },
+  "acidplant05": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant05",
+   "tier": "billboard"
+  },
+  "acidplant05b": {
+   "height": 160,
+   "sprite": "acidplant_gaf_acidplant05b",
+   "tier": "billboard"
+  },
+  "acidvent01": {
+   "height": 0,
+   "sprite": "acidvents_gaf_acidvent01",
+   "tier": "decal"
+  },
+  "acidvent02": {
+   "height": 0,
+   "sprite": "acidvents_gaf_acidvent02",
+   "tier": "decal"
+  },
+  "acidvent03": {
+   "height": 0,
+   "sprite": "acidvents_gaf_acidvent03",
+   "tier": "decal"
+  },
+  "anemone01": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie01",
+   "tier": "decal"
+  },
+  "anemone02": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie02",
+   "tier": "decal"
+  },
+  "anemone03": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie03",
+   "tier": "decal"
+  },
+  "anemone04": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie04",
+   "tier": "decal"
+  },
+  "anemone05": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie05",
+   "tier": "decal"
+  },
+  "anemone06": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie06",
+   "tier": "decal"
+  },
+  "anemone07": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie07",
+   "tier": "decal"
+  },
+  "anemone08": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie08",
+   "tier": "decal"
+  },
+  "anemone09": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie09",
+   "tier": "decal"
+  },
+  "anemone13": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie13",
+   "tier": "decal"
+  },
+  "anemone15": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie15",
+   "tier": "decal"
+  },
+  "anemone16": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie16",
+   "tier": "decal"
+  },
+  "anemone17": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie17",
+   "tier": "decal"
+  },
+  "anemone18": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie18",
+   "tier": "decal"
+  },
+  "anemone19": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie19",
+   "tier": "decal"
+  },
+  "anemone20": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie20",
+   "tier": "decal"
+  },
+  "anemone21": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie21",
+   "tier": "decal"
+  },
+  "anemone22": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie22",
+   "tier": "decal"
+  },
+  "anemone23": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie23",
+   "tier": "decal"
+  },
+  "anemone24": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie24",
+   "tier": "decal"
+  },
+  "anemone25": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie25",
+   "tier": "decal"
+  },
+  "anemone26": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie26",
+   "tier": "decal"
+  },
+  "anemone27": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie27",
+   "tier": "decal"
+  },
+  "anemone28": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie28",
+   "tier": "decal"
+  },
+  "anemone29": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie29",
+   "tier": "decal"
+  },
+  "anemone30": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie30",
+   "tier": "decal"
+  },
+  "anemone31": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie31",
+   "tier": "decal"
+  },
+  "anemone33": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie33",
+   "tier": "decal"
+  },
+  "anemone34": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie34",
+   "tier": "decal"
+  },
+  "anemone37": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie37",
+   "tier": "decal"
+  },
+  "anemone38": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie38",
+   "tier": "decal"
+  },
+  "anemone39": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie39",
+   "tier": "decal"
+  },
+  "anemone40": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie40",
+   "tier": "decal"
+  },
+  "anemone41": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie41",
+   "tier": "decal"
+  },
+  "anemone42": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie42",
+   "tier": "decal"
+  },
+  "anemone43": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie43",
+   "tier": "decal"
+  },
+  "anemone44": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie44",
+   "tier": "decal"
+  },
+  "anemone45": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie45",
+   "tier": "decal"
+  },
+  "anemone46": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie46",
+   "tier": "decal"
+  },
+  "anemone47": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie47",
+   "tier": "decal"
+  },
+  "anemone48": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie48",
+   "tier": "decal"
+  },
+  "anemone49": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie49",
+   "tier": "decal"
+  },
+  "anemone50": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie50",
+   "tier": "decal"
+  },
+  "anemone51": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie51",
+   "tier": "decal"
+  },
+  "anemone52": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie52",
+   "tier": "decal"
+  },
+  "anemone53": {
+   "height": 1,
+   "sprite": "anemones_gaf_anemonie53",
+   "tier": "decal"
+  },
+  "aquacoral01": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral01",
+   "tier": "decal"
+  },
+  "aquacoral02": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral02",
+   "tier": "decal"
+  },
+  "aquacoral03": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral03",
+   "tier": "decal"
+  },
+  "aquacoral04": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral04",
+   "tier": "decal"
+  },
+  "aquacoral05": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral05",
+   "tier": "decal"
+  },
+  "aquacoral06": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral06",
+   "tier": "decal"
+  },
+  "aquacoral07": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral07",
+   "tier": "decal"
+  },
+  "aquacoral08": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral08",
+   "tier": "decal"
+  },
+  "aquacoral09": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral09",
+   "tier": "decal"
+  },
+  "aquacoral10": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral10",
+   "tier": "decal"
+  },
+  "aquacoral11": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral11",
+   "tier": "decal"
+  },
+  "aquacoral12": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral12",
+   "tier": "decal"
+  },
+  "aquacoral13": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral13",
+   "tier": "decal"
+  },
+  "aquacoral14": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral14",
+   "tier": "decal"
+  },
+  "aquacoral15": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral15",
+   "tier": "decal"
+  },
+  "aquacoral16": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral16",
+   "tier": "decal"
+  },
+  "aquacoral17": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral17",
+   "tier": "decal"
+  },
+  "aquacoral18": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral18",
+   "tier": "decal"
+  },
+  "aquacoral19": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral19",
+   "tier": "decal"
+  },
+  "aquacoral20": {
+   "height": 1,
+   "sprite": "aquacoral_gaf_aquacoral20",
+   "tier": "decal"
+  },
+  "aquaore1": {
+   "height": 0,
+   "sprite": "metals_gaf_aquaore03",
+   "tier": "decal"
+  },
+  "aquaore2": {
+   "height": 0,
+   "sprite": "metals_gaf_aquaore02",
+   "tier": "decal"
+  },
+  "aquaore3": {
+   "height": 0,
+   "sprite": "metals_gaf_aquaore01",
+   "tier": "decal"
+  },
+  "archiaquaore1": {
+   "height": 0,
+   "sprite": "archiaquaore_gaf_archiaquaore1",
+   "tier": "decal"
+  },
+  "archiaquaore2": {
+   "height": 0,
+   "sprite": "archiaquaore_gaf_archiaquaore2",
+   "tier": "decal"
+  },
+  "archiaquaore3": {
+   "height": 0,
+   "sprite": "archiaquaore_gaf_archiaquaore3",
+   "tier": "decal"
+  },
+  "archifoliage01": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage01",
+   "tier": "decal"
+  },
+  "archifoliage02": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage02",
+   "tier": "decal"
+  },
+  "archifoliage03": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage03",
+   "tier": "decal"
+  },
+  "archifoliage04": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage04",
+   "tier": "decal"
+  },
+  "archifoliage04x": {
+   "height": 0,
+   "sprite": "archifoli_gaf_folixtra04",
+   "tier": "decal"
+  },
+  "archifoliage05": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage05",
+   "tier": "decal"
+  },
+  "archifoliage05x": {
+   "height": 0,
+   "sprite": "archifoli_gaf_folixtra05",
+   "tier": "decal"
+  },
+  "archifoliage06": {
+   "height": 0,
+   "sprite": "archifoli_gaf_foliage06",
+   "tier": "decal"
+  },
+  "architree01": {
+   "height": 46,
+   "model": "architrees_gaf_palm01",
+   "tier": "model3d"
+  },
+  "architree01crisp": {
+   "height": 46,
+   "sprite": "architrees_gaf_palm01crisp",
+   "tier": "billboard"
+  },
+  "architree02": {
+   "height": 54,
+   "model": "architrees_gaf_palm02",
+   "tier": "model3d"
+  },
+  "architree02crisp": {
+   "height": 54,
+   "sprite": "architrees_gaf_palm02crisp",
+   "tier": "billboard"
+  },
+  "architree03": {
+   "height": 55,
+   "model": "architrees_gaf_palm03",
+   "tier": "model3d"
+  },
+  "architree03crisp": {
+   "height": 55,
+   "sprite": "architrees_gaf_palm03crisp",
+   "tier": "billboard"
+  },
+  "architree04": {
+   "height": 54,
+   "model": "architrees_gaf_palm04",
+   "tier": "model3d"
+  },
+  "architree04crisp": {
+   "height": 54,
+   "model": "architrees_gaf_palm04crisp",
+   "tier": "model3d"
+  },
+  "architree05": {
+   "height": 56,
+   "model": "architrees_gaf_palm05",
+   "tier": "model3d"
+  },
+  "architree05crisp": {
+   "height": 56,
+   "sprite": "architrees_gaf_palm05crisp",
+   "tier": "billboard"
+  },
+  "architree06": {
+   "height": 66,
+   "model": "architrees_gaf_palm06",
+   "tier": "model3d"
+  },
+  "architree06crisp": {
+   "height": 66,
+   "sprite": "architrees_gaf_palm06crisp",
+   "tier": "billboard"
+  },
+  "archivent01": {
+   "height": 0,
+   "sprite": "archivents_gaf_vent01",
+   "tier": "decal"
+  },
+  "archivent02": {
+   "height": 0,
+   "sprite": "archivents_gaf_vent02",
+   "tier": "decal"
+  },
+  "archmetal1": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetal1",
+   "tier": "decal"
+  },
+  "archmetal2": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetal2",
+   "tier": "decal"
+  },
+  "archmetal3": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetal3",
+   "tier": "decal"
+  },
+  "archmetalb2": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetalb02",
+   "tier": "decal"
+  },
+  "archmetalb3": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetalb03",
+   "tier": "decal"
+  },
+  "archmetalc2": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetalc02",
+   "tier": "decal"
+  },
+  "archmetalc3": {
+   "height": 0,
+   "sprite": "archimetal_gaf_archmetalc03",
+   "tier": "decal"
+  },
+  "barrier01": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier01",
+   "tier": "billboard"
+  },
+  "barrier02": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier02",
+   "tier": "billboard"
+  },
+  "barrier03": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier03",
+   "tier": "billboard"
+  },
+  "barrier04": {
+   "height": 80,
+   "sprite": "barriers_gaf_barrier04",
+   "tier": "billboard"
+  },
+  "barrier05": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier05",
+   "tier": "billboard"
+  },
+  "barrier06": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier06",
+   "tier": "billboard"
+  },
+  "barrier07": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier07",
+   "tier": "billboard"
+  },
+  "barrier09": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier09",
+   "tier": "billboard"
+  },
+  "barrier10": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier10",
+   "tier": "billboard"
+  },
+  "barrier11": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier11",
+   "tier": "billboard"
+  },
+  "barrier12": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier12",
+   "tier": "billboard"
+  },
+  "barrier13": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier13",
+   "tier": "billboard"
+  },
+  "barrier15": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier15",
+   "tier": "billboard"
+  },
+  "barrier17": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier17",
+   "tier": "billboard"
+  },
+  "barrier18": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier18",
+   "tier": "billboard"
+  },
+  "barrier19": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier19",
+   "tier": "billboard"
+  },
+  "barrier22": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier22",
+   "tier": "billboard"
+  },
+  "barrier23": {
+   "height": 20,
+   "sprite": "barriers_gaf_barrier23",
+   "tier": "billboard"
+  },
+  "building01": {
+   "height": 460,
+   "sprite": "ur-buildings1_gaf_ur-building01",
+   "tier": "billboard"
+  },
+  "building01b": {
+   "height": 400,
+   "sprite": "ur-buildings1_gaf_u-buildwreck01",
+   "tier": "billboard"
+  },
+  "building01c": {
+   "height": 100,
+   "sprite": "ur-buildings1_gaf_u-gird01",
+   "tier": "billboard"
+  },
+  "building02": {
+   "height": 200,
+   "sprite": "ur-buildings1_gaf_ur-building02",
+   "tier": "billboard"
+  },
+  "building02b": {
+   "height": 175,
+   "sprite": "ur-buildings1_gaf_u-buildwreck02",
+   "tier": "billboard"
+  },
+  "building02c": {
+   "height": 385,
+   "sprite": "ur-buildings1_gaf_u-gird02",
+   "tier": "billboard"
+  },
+  "building03": {
+   "height": 280,
+   "sprite": "ur-buildings1_gaf_ur-building03",
+   "tier": "billboard"
+  },
+  "building03b": {
+   "height": 200,
+   "sprite": "ur-buildings1_gaf_u-buildwreck03",
+   "tier": "billboard"
+  },
+  "building03c": {
+   "height": 185,
+   "sprite": "ur-buildings1_gaf_u-gird03",
+   "tier": "billboard"
+  },
+  "building04": {
+   "height": 490,
+   "sprite": "ur-buildings1_gaf_ur-building04",
+   "tier": "billboard"
+  },
+  "building04b": {
+   "height": 400,
+   "sprite": "ur-buildings1_gaf_u-buildwreck04",
+   "tier": "billboard"
+  },
+  "building04c": {
+   "height": 385,
+   "sprite": "ur-buildings1_gaf_u-gird04",
+   "tier": "billboard"
+  },
+  "building05": {
+   "height": 420,
+   "sprite": "ur-buildings1_gaf_ur-building05",
+   "tier": "billboard"
+  },
+  "building05b": {
+   "height": 380,
+   "sprite": "ur-buildings1_gaf_u-buildwreck05",
+   "tier": "billboard"
+  },
+  "building05c": {
+   "height": 325,
+   "sprite": "ur-buildings1_gaf_u-gird05",
+   "tier": "billboard"
+  },
+  "building06": {
+   "height": 220,
+   "sprite": "ur-buildings2_gaf_ur-building06",
+   "tier": "billboard"
+  },
+  "building06b": {
+   "height": 220,
+   "sprite": "ur-buildings2_gaf_u-buildwreck06",
+   "tier": "billboard"
+  },
+  "building06c": {
+   "height": 180,
+   "sprite": "ur-buildings2_gaf_u-gird06",
+   "tier": "billboard"
+  },
+  "building07": {
+   "height": 460,
+   "sprite": "ur-buildings2_gaf_ur-building07",
+   "tier": "billboard"
+  },
+  "building07b": {
+   "height": 420,
+   "sprite": "ur-buildings2_gaf_u-buildwreck07",
+   "tier": "billboard"
+  },
+  "building07c": {
+   "height": 250,
+   "sprite": "ur-buildings2_gaf_u-gird07",
+   "tier": "billboard"
+  },
+  "building08": {
+   "height": 110,
+   "sprite": "ur-buildings2_gaf_ur-building08",
+   "tier": "billboard"
+  },
+  "building08b": {
+   "height": 100,
+   "sprite": "ur-buildings2_gaf_u-buildwreck08",
+   "tier": "billboard"
+  },
+  "building08c": {
+   "height": 85,
+   "sprite": "ur-buildings2_gaf_u-gird08",
+   "tier": "billboard"
+  },
+  "building09": {
+   "height": 110,
+   "sprite": "ur-buildings2_gaf_ur-building09",
+   "tier": "billboard"
+  },
+  "building09b": {
+   "height": 95,
+   "sprite": "ur-buildings2_gaf_u-buildwreck09",
+   "tier": "billboard"
+  },
+  "building09c": {
+   "height": 70,
+   "sprite": "ur-buildings2_gaf_u-gird09",
+   "tier": "billboard"
+  },
+  "building10": {
+   "height": 105,
+   "sprite": "ur-buildings2_gaf_ur-building10",
+   "tier": "billboard"
+  },
+  "building10b": {
+   "height": 95,
+   "sprite": "ur-buildings2_gaf_u-buildwreck10",
+   "tier": "billboard"
+  },
+  "building10c": {
+   "height": 85,
+   "sprite": "ur-buildings2_gaf_u-gird10",
+   "tier": "billboard"
+  },
+  "building11": {
+   "height": 140,
+   "sprite": "ur-buildings3_gaf_ur-building11",
+   "tier": "billboard"
+  },
+  "building11b": {
+   "height": 120,
+   "sprite": "ur-buildings3_gaf_u-buildwreck11",
+   "tier": "billboard"
+  },
+  "building11c": {
+   "height": 95,
+   "sprite": "ur-buildings3_gaf_u-gird11",
+   "tier": "billboard"
+  },
+  "building12": {
+   "height": 230,
+   "sprite": "ur-buildings3_gaf_ur-building12",
+   "tier": "billboard"
+  },
+  "building12b": {
+   "height": 200,
+   "sprite": "ur-buildings3_gaf_u-buildwreck12",
+   "tier": "billboard"
+  },
+  "building12c": {
+   "height": 200,
+   "sprite": "ur-buildings3_gaf_u-gird12",
+   "tier": "billboard"
+  },
+  "building13": {
+   "height": 140,
+   "sprite": "ur-buildings3_gaf_ur-building13",
+   "tier": "billboard"
+  },
+  "building13b": {
+   "height": 100,
+   "sprite": "ur-buildings3_gaf_u-buildwreck13",
+   "tier": "billboard"
+  },
+  "building13c": {
+   "height": 385,
+   "sprite": "ur-buildings3_gaf_u-gird13",
+   "tier": "billboard"
+  },
+  "building14": {
+   "height": 160,
+   "sprite": "ur-buildings3_gaf_ur-building14",
+   "tier": "billboard"
+  },
+  "building14b": {
+   "height": 100,
+   "sprite": "ur-buildings3_gaf_u-buildwreck14",
+   "tier": "billboard"
+  },
+  "building14c": {
+   "height": 50,
+   "sprite": "ur-buildings3_gaf_u-gird14",
+   "tier": "decal"
+  },
+  "building15": {
+   "height": 170,
+   "sprite": "ur-buildings3_gaf_ur-building15",
+   "tier": "billboard"
+  },
+  "building15b": {
+   "height": 95,
+   "sprite": "ur-buildings3_gaf_u-buildwreck15",
+   "tier": "billboard"
+  },
+  "building15c": {
+   "height": 90,
+   "sprite": "ur-buildings3_gaf_u-gird15",
+   "tier": "billboard"
+  },
+  "buildingscar01": {
+   "height": 0,
+   "sprite": "ur-leftovers_gaf_ur-buildscar01",
+   "tier": "decal"
+  },
+  "buildingscar02": {
+   "height": 0,
+   "sprite": "ur-buildings1_gaf_ur-buildscar02",
+   "tier": "decal"
+  },
+  "buildingscar03": {
+   "height": 0,
+   "sprite": "ur-buildings1_gaf_ur-buildscar03",
+   "tier": "decal"
+  },
+  "buildingscar04": {
+   "height": 0,
+   "sprite": "ur-buildings1_gaf_ur-buildscar04",
+   "tier": "decal"
+  },
+  "buildingscar05": {
+   "height": 0,
+   "sprite": "ur-buildings1_gaf_ur-buildscar05",
+   "tier": "decal"
+  },
+  "buildingscar06": {
+   "height": 0,
+   "sprite": "ur-leftovers_gaf_ur-buildscar06",
+   "tier": "decal"
+  },
+  "buildingscar07": {
+   "height": 0,
+   "sprite": "ur-buildings2_gaf_ur-buildscar07",
+   "tier": "decal"
+  },
+  "buildingscar09": {
+   "height": 0,
+   "sprite": "ur-buildings2_gaf_ur-buildscar09",
+   "tier": "decal"
+  },
+  "buildingscar10": {
+   "height": 0,
+   "sprite": "ur-buildings2_gaf_ur-buildscar10",
+   "tier": "decal"
+  },
+  "buildingscar11": {
+   "height": 0,
+   "sprite": "ur-leftovers_gaf_ur-buildscar11",
+   "tier": "decal"
+  },
+  "buildingscar12": {
+   "height": 0,
+   "sprite": "ur-buildings3_gaf_ur-buildscar12",
+   "tier": "decal"
+  },
+  "buildingscar14": {
+   "height": 0,
+   "sprite": "ur-buildings3_gaf_ur-buildscar14",
+   "tier": "decal"
+  },
+  "buildingscar15": {
+   "height": 0,
+   "sprite": "ur-buildings3_gaf_ur-buildscar15",
+   "tier": "decal"
+  },
+  "car01": {
+   "height": 14,
+   "sprite": "cars_gaf_car01",
+   "tier": "decal"
+  },
+  "car02": {
+   "height": 14,
+   "sprite": "cars_gaf_car02",
+   "tier": "decal"
+  },
+  "car03": {
+   "height": 15,
+   "sprite": "cars_gaf_car03",
+   "tier": "billboard"
+  },
+  "car04": {
+   "height": 14,
+   "sprite": "cars_gaf_car04",
+   "tier": "decal"
+  },
+  "car05": {
+   "height": 15,
+   "sprite": "cars_gaf_car05",
+   "tier": "billboard"
+  },
+  "car06": {
+   "height": 15,
+   "sprite": "cars_gaf_car06",
+   "tier": "billboard"
+  },
+  "car07": {
+   "height": 15,
+   "sprite": "cars_gaf_car07",
+   "tier": "billboard"
+  },
+  "car08": {
+   "height": 15,
+   "sprite": "cars_gaf_car08",
+   "tier": "billboard"
+  },
+  "car09": {
+   "height": 15,
+   "sprite": "cars_gaf_car09",
+   "tier": "billboard"
+  },
+  "car10": {
+   "height": 15,
+   "sprite": "cars_gaf_car10",
+   "tier": "billboard"
+  },
+  "car11": {
+   "height": 15,
+   "sprite": "cars_gaf_car11",
+   "tier": "billboard"
+  },
+  "car12": {
+   "height": 15,
+   "sprite": "cars2_gaf_car12",
+   "tier": "billboard"
+  },
+  "car13": {
+   "height": 15,
+   "sprite": "cars2_gaf_car13",
+   "tier": "billboard"
+  },
+  "car14": {
+   "height": 15,
+   "sprite": "cars2_gaf_car14",
+   "tier": "billboard"
+  },
+  "car15": {
+   "height": 15,
+   "sprite": "cars2_gaf_car15",
+   "tier": "billboard"
+  },
+  "car16": {
+   "height": 15,
+   "sprite": "cars2_gaf_car16",
+   "tier": "billboard"
+  },
+  "car17": {
+   "height": 15,
+   "sprite": "cars2_gaf_car17",
+   "tier": "billboard"
+  },
+  "car18": {
+   "height": 15,
+   "sprite": "cars2_gaf_car18",
+   "tier": "billboard"
+  },
+  "car19": {
+   "height": 15,
+   "sprite": "cars2_gaf_car19",
+   "tier": "billboard"
+  },
+  "car20": {
+   "height": 15,
+   "sprite": "cars2_gaf_car20",
+   "tier": "billboard"
+  },
+  "car21": {
+   "height": 15,
+   "sprite": "cars2_gaf_car21",
+   "tier": "billboard"
+  },
+  "carscar01": {
+   "height": 0,
+   "sprite": "cars_gaf_carscar01",
+   "tier": "decal"
+  },
+  "carscar02": {
+   "height": 0,
+   "sprite": "cars_gaf_carscar02",
+   "tier": "decal"
+  },
+  "carscar03": {
+   "height": 0,
+   "sprite": "cars2_gaf_carscar03",
+   "tier": "decal"
+  },
+  "carscar04": {
+   "height": 0,
+   "sprite": "cars2_gaf_carscar04",
+   "tier": "decal"
+  },
+  "carscar05": {
+   "height": 0,
+   "sprite": "cars2_gaf_carscar05",
+   "tier": "decal"
+  },
+  "comscar01": {
+   "height": 0,
+   "sprite": "statue_gaf_comscar01",
+   "tier": "decal"
+  },
+  "comscar02": {
+   "height": 0,
+   "sprite": "statue_gaf_comscar02",
+   "tier": "decal"
+  },
+  "comstat01": {
+   "height": 240,
+   "sprite": "statue_gaf_comstat01",
+   "tier": "billboard"
+  },
+  "comstat02": {
+   "height": 275,
+   "sprite": "statue_gaf_comstat02",
+   "tier": "billboard"
+  },
+  "coral01": {
+   "height": 120,
+   "sprite": "coral_gaf_coral01",
+   "tier": "billboard"
+  },
+  "coral02": {
+   "height": 120,
+   "sprite": "coral_gaf_coral02",
+   "tier": "billboard"
+  },
+  "coral03": {
+   "height": 120,
+   "sprite": "coral_gaf_coral03",
+   "tier": "billboard"
+  },
+  "coral04": {
+   "height": 120,
+   "sprite": "coral_gaf_coral04",
+   "tier": "billboard"
+  },
+  "coral05": {
+   "height": 120,
+   "sprite": "coral_gaf_coral05",
+   "tier": "billboard"
+  },
+  "coral06": {
+   "height": 120,
+   "sprite": "coral_gaf_coral06",
+   "tier": "billboard"
+  },
+  "coral07": {
+   "height": 120,
+   "sprite": "coral_gaf_coral07",
+   "tier": "billboard"
+  },
+  "coral08": {
+   "height": 120,
+   "sprite": "coral_gaf_coral08",
+   "tier": "billboard"
+  },
+  "coral09": {
+   "height": 120,
+   "sprite": "coral_gaf_coral09",
+   "tier": "billboard"
+  },
+  "coral10": {
+   "height": 120,
+   "sprite": "coral_gaf_coral10",
+   "tier": "billboard"
+  },
+  "coral11": {
+   "height": 120,
+   "sprite": "coral_gaf_coral11",
+   "tier": "billboard"
+  },
+  "coral12": {
+   "height": 120,
+   "sprite": "coral_gaf_coral12",
+   "tier": "billboard"
+  },
+  "coral13": {
+   "height": 120,
+   "sprite": "coral_gaf_coral13",
+   "tier": "billboard"
+  },
+  "coral14": {
+   "height": 120,
+   "sprite": "coral_gaf_coral14",
+   "tier": "billboard"
+  },
+  "coral15": {
+   "height": 120,
+   "sprite": "coral_gaf_coral15",
+   "tier": "billboard"
+  },
+  "coral16": {
+   "height": 120,
+   "sprite": "coral_gaf_coral16",
+   "tier": "billboard"
+  },
+  "coral17": {
+   "height": 120,
+   "sprite": "coral_gaf_coral17",
+   "tier": "billboard"
+  },
+  "coral18": {
+   "height": 120,
+   "sprite": "coral_gaf_coral18",
+   "tier": "billboard"
+  },
+  "coral20": {
+   "height": 0,
+   "sprite": "coral_gaf_coral20",
+   "tier": "decal"
+  },
+  "crystalaquaore1": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-aquaore01",
+   "tier": "decal"
+  },
+  "crystalaquaore2": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-aquaore02",
+   "tier": "decal"
+  },
+  "crystalaquaore3": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-aquaore03",
+   "tier": "decal"
+  },
+  "crystalmetal1": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-metal01",
+   "tier": "decal"
+  },
+  "crystalmetal2": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-metal02",
+   "tier": "decal"
+  },
+  "crystalmetal3": {
+   "height": 0,
+   "sprite": "crys-metal_gaf_crys-metal03",
+   "tier": "decal"
+  },
+  "crystalspire01": {
+   "height": 420,
+   "sprite": "crys-spire_gaf_crystalspire01",
+   "tier": "billboard"
+  },
+  "crystalspire02": {
+   "height": 240,
+   "sprite": "crys-spire_gaf_crystalspire02",
+   "tier": "billboard"
+  },
+  "crystalspire03": {
+   "height": 160,
+   "sprite": "crys-spire_gaf_crystalspire03",
+   "tier": "billboard"
+  },
+  "crystalspire04": {
+   "height": 120,
+   "sprite": "crys-spire_gaf_crystalspire04",
+   "tier": "billboard"
+  },
+  "crystalspire05": {
+   "height": 140,
+   "sprite": "crys-spire_gaf_crystalspire05",
+   "tier": "billboard"
+  },
+  "crystalspire06": {
+   "height": 200,
+   "sprite": "crys-spire_gaf_crystalspire06",
+   "tier": "billboard"
+  },
+  "crystalspire07": {
+   "height": 340,
+   "sprite": "crys-spire_gaf_crystalspire07",
+   "tier": "billboard"
+  },
+  "crystalspire08": {
+   "height": 160,
+   "model": "crys-spire_gaf_crystalspire08",
+   "tier": "model3d"
+  },
+  "crystalspire09": {
+   "height": 180,
+   "sprite": "crys-spire_gaf_crystalspire09",
+   "tier": "billboard"
+  },
+  "crystalspire10": {
+   "height": 100,
+   "sprite": "crys-spire_gaf_crystalspire10",
+   "tier": "billboard"
+  },
+  "crystalspire11": {
+   "height": 400,
+   "sprite": "crys-spire_gaf_crystalspire11",
+   "tier": "billboard"
+  },
+  "crystalvent01": {
+   "height": 0,
+   "sprite": "crys-vent_gaf_crys-therm01",
+   "tier": "decal"
+  },
+  "crystalvent02": {
+   "height": 0,
+   "sprite": "crys-vent_gaf_crys-therm02",
+   "tier": "decal"
+  },
+  "crystalvent03": {
+   "height": 0,
+   "sprite": "crys-vent_gaf_crys-therm03",
+   "tier": "decal"
+  },
+  "crystalvent04": {
+   "height": 0,
+   "sprite": "crys-vent_gaf_crys-therm04",
+   "tier": "decal"
+  },
+  "crystalvent05": {
+   "height": 0,
+   "sprite": "crys-vent_gaf_crys-therm05",
+   "tier": "decal"
+  },
+  "drymetal01": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metal01",
+   "tier": "decal"
+  },
+  "drymetal02": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metal02",
+   "tier": "decal"
+  },
+  "drymetal03": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metal03",
+   "tier": "decal"
+  },
+  "drymetalb01": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metalb01",
+   "tier": "decal"
+  },
+  "drymetalb02": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metalb02",
+   "tier": "decal"
+  },
+  "drymetalb03": {
+   "height": 0,
+   "sprite": "drymetal_gaf_metalb03",
+   "tier": "decal"
+  },
+  "dryrock01": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock01",
+   "tier": "decal"
+  },
+  "dryrock02": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock02",
+   "tier": "decal"
+  },
+  "dryrock03": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock03",
+   "tier": "decal"
+  },
+  "dryrock04": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock04",
+   "tier": "decal"
+  },
+  "dryrock05": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock05",
+   "tier": "decal"
+  },
+  "dryrock06": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock06",
+   "tier": "decal"
+  },
+  "dryrock07": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock07",
+   "tier": "decal"
+  },
+  "dryrock08": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock08",
+   "tier": "decal"
+  },
+  "dryrock09": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock09",
+   "tier": "decal"
+  },
+  "dryrock10": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock10",
+   "tier": "decal"
+  },
+  "dryrock11": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock11",
+   "tier": "decal"
+  },
+  "dryrock12": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock12",
+   "tier": "decal"
+  },
+  "dryrock13": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock13",
+   "tier": "decal"
+  },
+  "dryrock14": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock14",
+   "tier": "decal"
+  },
+  "dryrock15": {
+   "height": 5,
+   "sprite": "dryrocks_gaf_rock15",
+   "tier": "decal"
+  },
+  "dryruin01": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin01",
+   "tier": "billboard"
+  },
+  "dryruin03": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin03",
+   "tier": "billboard"
+  },
+  "dryruin04": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin04",
+   "tier": "billboard"
+  },
+  "dryruin06": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin06",
+   "tier": "billboard"
+  },
+  "dryruin07": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin07",
+   "tier": "billboard"
+  },
+  "dryruin08": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin08",
+   "tier": "billboard"
+  },
+  "dryruin09": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin09",
+   "tier": "billboard"
+  },
+  "dryruin10": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin10",
+   "tier": "billboard"
+  },
+  "dryruin11": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin11",
+   "tier": "billboard"
+  },
+  "dryruin14": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin14",
+   "tier": "billboard"
+  },
+  "dryruin15": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin15",
+   "tier": "billboard"
+  },
+  "dryruin16": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin16",
+   "tier": "billboard"
+  },
+  "dryruin18": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin18",
+   "tier": "billboard"
+  },
+  "dryruin19": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin19",
+   "tier": "billboard"
+  },
+  "dryruin20": {
+   "height": 15,
+   "sprite": "ruins1_gaf_ruin20",
+   "tier": "billboard"
+  },
+  "dryvent01": {
+   "height": 0,
+   "sprite": "dryvents_gaf_vent01",
+   "tier": "decal"
+  },
+  "dryvent02": {
+   "height": 0,
+   "sprite": "dryvents_gaf_vent02",
+   "tier": "decal"
+  },
+  "dryvent04": {
+   "height": 0,
+   "sprite": "dryvents_gaf_vent04",
+   "tier": "decal"
+  },
+  "dryvent05": {
+   "height": 0,
+   "sprite": "dryvents_gaf_vent05",
+   "tier": "decal"
+  },
+  "dryvent06": {
+   "height": 0,
+   "sprite": "dryvents_gaf_vent06",
+   "tier": "decal"
+  },
+  "fogstrata01": {
+   "height": 360,
+   "sprite": "slatestrata_gaf_sl-fogstrata01",
+   "tier": "billboard"
+  },
+  "fogstrata02": {
+   "height": 310,
+   "sprite": "slatestrata_gaf_sl-fogstrata02",
+   "tier": "billboard"
+  },
+  "fogstrata03": {
+   "height": 460,
+   "sprite": "slatestrata_gaf_sl-fogstrata03",
+   "tier": "billboard"
+  },
+  "fogstrata04": {
+   "height": 440,
+   "sprite": "slatestrata_gaf_sl-fogstrata04",
+   "tier": "billboard"
+  },
+  "fogstrata05": {
+   "height": 260,
+   "sprite": "slatestrata_gaf_sl-fogstrata05",
+   "tier": "billboard"
+  },
+  "fogstrata06": {
+   "height": 110,
+   "sprite": "slatestrata_gaf_sl-fogstrata06",
+   "tier": "billboard"
+  },
+  "fogstrata07": {
+   "height": 140,
+   "sprite": "slatestrata_gaf_sl-fogstrata07",
+   "tier": "billboard"
+  },
+  "fogstrata08": {
+   "height": 160,
+   "sprite": "slatestrata_gaf_sl-fogstrata08",
+   "tier": "billboard"
+  },
+  "fogstrata09": {
+   "height": 160,
+   "sprite": "slatestrata_gaf_sl-fogstrata09",
+   "tier": "billboard"
+  },
+  "fogstrata10": {
+   "height": 400,
+   "sprite": "slatestrata_gaf_sl-fogstrata10",
+   "tier": "billboard"
+  },
+  "fogstrata11": {
+   "height": 160,
+   "sprite": "slatestrata_gaf_sl-fogstrata11",
+   "tier": "billboard"
+  },
+  "frond01": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond01",
+   "tier": "decal"
+  },
+  "frond01crisp": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond01crisp",
+   "tier": "decal"
+  },
+  "frond01scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond01crisp",
+   "tier": "decal"
+  },
+  "frond02": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond02",
+   "tier": "decal"
+  },
+  "frond02crisp": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond02crisp",
+   "tier": "decal"
+  },
+  "frond02scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond02crisp",
+   "tier": "decal"
+  },
+  "frond03": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond03",
+   "tier": "decal"
+  },
+  "frond03crisp": {
+   "height": 0,
+   "sprite": "archipelago_gaf_frond03crisp",
+   "tier": "decal"
+  },
+  "frond03scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond03crisp",
+   "tier": "decal"
+  },
+  "frond04": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond04",
+   "tier": "decal"
+  },
+  "frond04crisp": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond04crisp",
+   "tier": "decal"
+  },
+  "frond04scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond04crisp",
+   "tier": "decal"
+  },
+  "frond05": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond05",
+   "tier": "decal"
+  },
+  "frond05crisp": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond05crisp",
+   "tier": "decal"
+  },
+  "frond05scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond05crisp",
+   "tier": "decal"
+  },
+  "frond06": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond06",
+   "tier": "decal"
+  },
+  "frond06crisp": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond06crisp",
+   "tier": "decal"
+  },
+  "frond06scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond06crisp",
+   "tier": "decal"
+  },
+  "frond07": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond07",
+   "tier": "decal"
+  },
+  "frond07crisp": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond07crisp",
+   "tier": "decal"
+  },
+  "frond07scar": {
+   "height": 0,
+   "sprite": "archifronds_gaf_frond07crisp",
+   "tier": "decal"
+  },
+  "geothermal": {
+   "height": 0,
+   "sprite": "geotherm_gaf_geotherm",
+   "tier": "decal"
+  },
+  "greenaquaore1": {
+   "height": 4,
+   "sprite": "greenaquaore_gaf_greenaquaore01",
+   "tier": "decal"
+  },
+  "greenaquaore2": {
+   "height": 4,
+   "sprite": "greenaquaore_gaf_greenaquaore02",
+   "tier": "decal"
+  },
+  "greenaquaore3": {
+   "height": 4,
+   "sprite": "greenaquaore_gaf_greenaquaore03",
+   "tier": "decal"
+  },
+  "greenvent01": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent01",
+   "tier": "decal"
+  },
+  "greenvent02": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent02",
+   "tier": "decal"
+  },
+  "greenvent03": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent03",
+   "tier": "decal"
+  },
+  "greenvent04": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent04",
+   "tier": "decal"
+  },
+  "greenvent05": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent05",
+   "tier": "decal"
+  },
+  "greenvent06": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent06",
+   "tier": "decal"
+  },
+  "greenvent07": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent07",
+   "tier": "decal"
+  },
+  "greenvent08": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent08",
+   "tier": "decal"
+  },
+  "greenvent10": {
+   "height": 0,
+   "sprite": "greenvents_gaf_vent10",
+   "tier": "decal"
+  },
+  "hygienescar": {
+   "height": 0,
+   "sprite": "statue_gaf_hygienescar",
+   "tier": "decal"
+  },
+  "iceaquaore1": {
+   "height": 4,
+   "sprite": "iceaquaore_gaf_iceaquaore1",
+   "tier": "decal"
+  },
+  "iceaquaore2": {
+   "height": 4,
+   "sprite": "iceaquaore_gaf_iceaquaore2",
+   "tier": "decal"
+  },
+  "iceaquaore3": {
+   "height": 4,
+   "sprite": "iceaquaore_gaf_iceaquaore3",
+   "tier": "decal"
+  },
+  "icechunk01": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk01",
+   "tier": "decal"
+  },
+  "icechunk02": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk02",
+   "tier": "decal"
+  },
+  "icechunk03": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk03",
+   "tier": "decal"
+  },
+  "icechunk04": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk04",
+   "tier": "decal"
+  },
+  "icechunk05": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk05",
+   "tier": "decal"
+  },
+  "icechunk06": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk06",
+   "tier": "decal"
+  },
+  "icechunk07": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk07",
+   "tier": "decal"
+  },
+  "icechunk08": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk08",
+   "tier": "decal"
+  },
+  "icechunk09": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk09",
+   "tier": "decal"
+  },
+  "icechunk10": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk10",
+   "tier": "decal"
+  },
+  "icechunk11": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk11",
+   "tier": "decal"
+  },
+  "icechunk12": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk12",
+   "tier": "decal"
+  },
+  "icechunk13": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk13",
+   "tier": "decal"
+  },
+  "icechunk14": {
+   "height": 0,
+   "sprite": "icechunks_gaf_chunk14",
+   "tier": "decal"
+  },
+  "icemetal01": {
+   "height": 0,
+   "sprite": "icemetal_gaf_metal01",
+   "tier": "decal"
+  },
+  "icemetal02": {
+   "height": 0,
+   "sprite": "icemetal_gaf_metal02",
+   "tier": "decal"
+  },
+  "icemetal03": {
+   "height": 0,
+   "sprite": "icemetal_gaf_metal03",
+   "tier": "decal"
+  },
+  "icevent01": {
+   "height": 0,
+   "sprite": "icevents_gaf_vent01",
+   "tier": "decal"
+  },
+  "icevent02": {
+   "height": 0,
+   "sprite": "icevents_gaf_vent02",
+   "tier": "decal"
+  },
+  "icevent03": {
+   "height": 0,
+   "sprite": "icevents_gaf_vent03",
+   "tier": "decal"
+  },
+  "icevent04": {
+   "height": 0,
+   "sprite": "icevents_gaf_vent04",
+   "tier": "decal"
+  },
+  "kelp-noshadow": {
+   "height": 250,
+   "sprite": "kelp_gaf_kelp01",
+   "tier": "decal"
+  },
+  "kelp-withshadow": {
+   "height": 250,
+   "sprite": "kelp_gaf_kelp01",
+   "tier": "decal"
+  },
+  "lavacrush01scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrush03scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush03scar",
+   "tier": "decal"
+  },
+  "lavacrusha003scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrusha004scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrusha008scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrushb012scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrushc003scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavacrushc005scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_lavacrush01scar",
+   "tier": "decal"
+  },
+  "lavametal1": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_metal1",
+   "tier": "decal"
+  },
+  "lavametal2": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_metal2",
+   "tier": "decal"
+  },
+  "lavametal3": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_metal3",
+   "tier": "decal"
+  },
+  "lavanode001": {
+   "height": 58,
+   "model": "lavastuff_gaf_node001",
+   "tier": "model3d"
+  },
+  "lavanode003b": {
+   "height": 30,
+   "model": "lavastuff_gaf_node003b",
+   "tier": "model3d"
+  },
+  "lavanode003d": {
+   "height": 31,
+   "model": "lavastuff_gaf_node003d",
+   "tier": "model3d"
+  },
+  "lavanode005": {
+   "height": 46,
+   "model": "lavastuff_gaf_node005",
+   "tier": "model3d"
+  },
+  "lavanode006": {
+   "height": 46,
+   "model": "lavastuff_gaf_node006",
+   "tier": "model3d"
+  },
+  "lavanode010": {
+   "height": 37,
+   "sprite": "lavastuff_gaf_node010",
+   "tier": "billboard"
+  },
+  "lavanode012": {
+   "height": 30,
+   "sprite": "lavastuff_gaf_node012",
+   "tier": "billboard"
+  },
+  "lavanode013": {
+   "height": 55,
+   "model": "lavastuff_gaf_node013",
+   "tier": "model3d"
+  },
+  "lavanode015": {
+   "height": 55,
+   "sprite": "lavastuff_gaf_node015",
+   "tier": "billboard"
+  },
+  "lavarocka003": {
+   "height": 8,
+   "sprite": "lavarocka_gaf_rocka003",
+   "tier": "decal"
+  },
+  "lavarocka004": {
+   "height": 0,
+   "sprite": "lavarocka_gaf_rocka004",
+   "tier": "decal"
+  },
+  "lavarocka005": {
+   "height": 2,
+   "sprite": "lavarocka_gaf_rocka005",
+   "tier": "decal"
+  },
+  "lavarocka006": {
+   "height": 4,
+   "sprite": "lavarocka_gaf_rocka006",
+   "tier": "decal"
+  },
+  "lavarocka006scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rocka006scar",
+   "tier": "decal"
+  },
+  "lavarocka008": {
+   "height": 32,
+   "sprite": "lavarocka_gaf_rocka008",
+   "tier": "billboard"
+  },
+  "lavarocka008scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rocka008scar",
+   "tier": "decal"
+  },
+  "lavarocka012": {
+   "height": 4,
+   "sprite": "lavarocka_gaf_rocka012",
+   "tier": "decal"
+  },
+  "lavarocka013": {
+   "height": 4,
+   "sprite": "lavarocka_gaf_rocka013",
+   "tier": "decal"
+  },
+  "lavarocka015": {
+   "height": 10,
+   "sprite": "lavarocka_gaf_rocka015",
+   "tier": "decal"
+  },
+  "lavarocka015scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rocka015scar",
+   "tier": "decal"
+  },
+  "lavarocka016": {
+   "height": 6,
+   "sprite": "lavarocka_gaf_rocka016",
+   "tier": "decal"
+  },
+  "lavarocka016scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rocka016scar",
+   "tier": "decal"
+  },
+  "lavarockb011": {
+   "height": 14,
+   "sprite": "lavarockb_gaf_rockb011",
+   "tier": "decal"
+  },
+  "lavarockb011scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockb011scar",
+   "tier": "decal"
+  },
+  "lavarockb012": {
+   "height": 14,
+   "sprite": "lavarockb_gaf_rockb012",
+   "tier": "decal"
+  },
+  "lavarockb012scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockb012scar",
+   "tier": "decal"
+  },
+  "lavarockb017": {
+   "height": 6,
+   "sprite": "lavarockb_gaf_rockb017",
+   "tier": "decal"
+  },
+  "lavarockb017scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockb017scar",
+   "tier": "decal"
+  },
+  "lavarockc003": {
+   "height": 30,
+   "sprite": "lavarockc_gaf_rockc003",
+   "tier": "billboard"
+  },
+  "lavarockc003scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockc003scar",
+   "tier": "decal"
+  },
+  "lavarockc005": {
+   "height": 20,
+   "model": "lavarockc_gaf_rockc005",
+   "tier": "model3d"
+  },
+  "lavarockc005scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockc005scar",
+   "tier": "decal"
+  },
+  "lavarockc008": {
+   "height": 6,
+   "sprite": "lavarockc_gaf_rockc008",
+   "tier": "decal"
+  },
+  "lavarockc008scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockc008scar",
+   "tier": "decal"
+  },
+  "lavarockc012": {
+   "height": 10,
+   "sprite": "lavarockc_gaf_rockc012",
+   "tier": "decal"
+  },
+  "lavarockc012scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockc012scar",
+   "tier": "decal"
+  },
+  "lavarockc015": {
+   "height": 14,
+   "sprite": "lavarockc_gaf_rockc015",
+   "tier": "decal"
+  },
+  "lavarockc015scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_rockc015scar",
+   "tier": "decal"
+  },
+  "lavaspire002": {
+   "height": 250,
+   "model": "lavastuff_gaf_spire002",
+   "tier": "model3d"
+  },
+  "lavaspire003": {
+   "height": 200,
+   "model": "lavastuff_gaf_spire003",
+   "tier": "model3d"
+  },
+  "lavaspire006a": {
+   "height": 142,
+   "sprite": "lavastuff_gaf_spire006a",
+   "tier": "billboard"
+  },
+  "lavaspire006c": {
+   "height": 83,
+   "model": "lavastuff_gaf_spire006c",
+   "tier": "model3d"
+  },
+  "lavaspire008a": {
+   "height": 148,
+   "model": "lavastuff_gaf_spire008a",
+   "tier": "model3d"
+  },
+  "lavaspire008b": {
+   "height": 194,
+   "model": "lavastuff_gaf_spire008b",
+   "tier": "model3d"
+  },
+  "lavaspire011": {
+   "height": 270,
+   "sprite": "lavastuff_gaf_spire011",
+   "tier": "billboard"
+  },
+  "lavaspire012": {
+   "height": 137,
+   "sprite": "lavastuff_gaf_spire012",
+   "tier": "billboard"
+  },
+  "lavaspire015": {
+   "height": 270,
+   "sprite": "lavastuff2_gaf_spire015",
+   "tier": "billboard"
+  },
+  "lavavent001": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent001",
+   "tier": "decal"
+  },
+  "lavavent002": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent002",
+   "tier": "decal"
+  },
+  "lavavent003": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent003",
+   "tier": "decal"
+  },
+  "lavavent004": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent004",
+   "tier": "decal"
+  },
+  "lavavent005": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent005",
+   "tier": "decal"
+  },
+  "lavavent006": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent006",
+   "tier": "decal"
+  },
+  "lavavent007": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent007",
+   "tier": "decal"
+  },
+  "lavavent008": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent008",
+   "tier": "decal"
+  },
+  "lavavent009": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent009",
+   "tier": "decal"
+  },
+  "lavavent010": {
+   "height": 0,
+   "sprite": "lavastuff2_gaf_tvent010",
+   "tier": "decal"
+  },
+  "light01": {
+   "height": 80,
+   "sprite": "u-lights_gaf_u-light01",
+   "tier": "billboard"
+  },
+  "light02": {
+   "height": 110,
+   "sprite": "u-lights_gaf_u-light02",
+   "tier": "billboard"
+  },
+  "light03": {
+   "height": 30,
+   "sprite": "u-lights_gaf_u-light03",
+   "tier": "billboard"
+  },
+  "light04": {
+   "height": 95,
+   "sprite": "u-lights_gaf_u-light04",
+   "tier": "billboard"
+  },
+  "light05": {
+   "height": 50,
+   "sprite": "u-lights_gaf_u-light05",
+   "tier": "billboard"
+  },
+  "light06": {
+   "height": 30,
+   "sprite": "u-lights_gaf_u-light06",
+   "tier": "billboard"
+  },
+  "light07": {
+   "height": 50,
+   "sprite": "u-lights_gaf_u-light07",
+   "tier": "billboard"
+  },
+  "light08": {
+   "height": 98,
+   "sprite": "u-lights_gaf_u-light08",
+   "tier": "billboard"
+  },
+  "lush01crisp": {
+   "height": 66,
+   "model": "tall-tree_gaf_talltree1crisp",
+   "tier": "model3d"
+  },
+  "lush02": {
+   "height": 66,
+   "sprite": "tall-tree_gaf_talltree2",
+   "tier": "billboard"
+  },
+  "lush02crisp": {
+   "height": 66,
+   "model": "tall-tree_gaf_talltree2crisp",
+   "tier": "model3d"
+  },
+  "lush03": {
+   "height": 66,
+   "sprite": "tall-tree_gaf_talltree3",
+   "tier": "billboard"
+  },
+  "lush03crisp": {
+   "height": 66,
+   "model": "tall-tree_gaf_talltree3crisp",
+   "tier": "model3d"
+  },
+  "lush04": {
+   "height": 66,
+   "model": "short-tree_gaf_tree04",
+   "tier": "model3d"
+  },
+  "lush04crisp": {
+   "height": 66,
+   "model": "short-tree_gaf_tree04crisp",
+   "tier": "model3d"
+  },
+  "lush05": {
+   "height": 66,
+   "model": "short-tree_gaf_tree05",
+   "tier": "model3d"
+  },
+  "lush05crisp": {
+   "height": 66,
+   "model": "short-tree_gaf_tree05crisp",
+   "tier": "model3d"
+  },
+  "lush06": {
+   "height": 66,
+   "model": "short-tree_gaf_tree06",
+   "tier": "model3d"
+  },
+  "lush06crisp": {
+   "height": 66,
+   "model": "short-tree_gaf_tree06crisp",
+   "tier": "model3d"
+  },
+  "lush07": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree07",
+   "tier": "model3d"
+  },
+  "lush07crisp": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree07crisp",
+   "tier": "model3d"
+  },
+  "lush08": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree08",
+   "tier": "model3d"
+  },
+  "lush08crisp": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree08crisp",
+   "tier": "model3d"
+  },
+  "lush09": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree09",
+   "tier": "model3d"
+  },
+  "lush09crisp": {
+   "height": 66,
+   "model": "tuber-tree_gaf_tree09crisp",
+   "tier": "model3d"
+  },
+  "lushfoliage01": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant01",
+   "tier": "decal"
+  },
+  "lushfoliage02": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant02",
+   "tier": "decal"
+  },
+  "lushfoliage03": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant03",
+   "tier": "decal"
+  },
+  "lushfoliage04": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant04",
+   "tier": "decal"
+  },
+  "lushfoliage05": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant05",
+   "tier": "decal"
+  },
+  "lushfoliage06": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant06",
+   "tier": "decal"
+  },
+  "lushfoliage07": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant07",
+   "tier": "decal"
+  },
+  "lushfoliage2-01": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant201",
+   "tier": "decal"
+  },
+  "lushfoliage2-02": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant202",
+   "tier": "decal"
+  },
+  "lushfoliage2-03": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant203",
+   "tier": "decal"
+  },
+  "lushfoliage2-04": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant204",
+   "tier": "decal"
+  },
+  "lushfoliage2-05": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushplant205",
+   "tier": "decal"
+  },
+  "lushmetal1": {
+   "height": 0,
+   "sprite": "metals_gaf_lushmetal03",
+   "tier": "decal"
+  },
+  "lushmetal2": {
+   "height": 0,
+   "sprite": "metals_gaf_lushmetal01",
+   "tier": "decal"
+  },
+  "lushmetal3": {
+   "height": 0,
+   "sprite": "metals_gaf_lushmetal02",
+   "tier": "decal"
+  },
+  "lushpsmudge01": {
+   "height": 0,
+   "sprite": "lushfoliage_gaf_lushpsmudge01",
+   "tier": "decal"
+  },
+  "lushpsmudge02": {
+   "height": 0,
+   "sprite": "lushfoliage_gaf_lushpsmudge02",
+   "tier": "decal"
+  },
+  "lushpsmudge03": {
+   "height": 0,
+   "sprite": "lushfoliage_gaf_lushpsmudge03",
+   "tier": "decal"
+  },
+  "lushpsmudge04": {
+   "height": 0,
+   "sprite": "lushfoliage_gaf_lushpsmudge04",
+   "tier": "decal"
+  },
+  "lushrock01": {
+   "height": 12,
+   "sprite": "lushrocks_gaf_lushrock01",
+   "tier": "decal"
+  },
+  "lushrock02": {
+   "height": 15,
+   "sprite": "lushrocks_gaf_lushrock02",
+   "tier": "billboard"
+  },
+  "lushrock03": {
+   "height": 26,
+   "sprite": "lushrocks_gaf_lushrock03",
+   "tier": "billboard"
+  },
+  "lushrock04": {
+   "height": 34,
+   "sprite": "lushrocks_gaf_lushrock04",
+   "tier": "billboard"
+  },
+  "lushrock05": {
+   "height": 40,
+   "sprite": "lushrocks_gaf_lushrock05",
+   "tier": "billboard"
+  },
+  "lushrock06": {
+   "height": 66,
+   "sprite": "lushrocks_gaf_lushrock06",
+   "tier": "billboard"
+  },
+  "lushrock07": {
+   "height": 74,
+   "sprite": "lushrocks_gaf_lushrock07",
+   "tier": "billboard"
+  },
+  "lushrock08": {
+   "height": 68,
+   "sprite": "lushrocks_gaf_lushrock08",
+   "tier": "billboard"
+  },
+  "lushrockscar": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar",
+   "tier": "decal"
+  },
+  "lushrockscar2": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar2",
+   "tier": "decal"
+  },
+  "lushrockscar3": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar3",
+   "tier": "decal"
+  },
+  "lushrockscar4": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar4",
+   "tier": "decal"
+  },
+  "lushrockscar5": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar5",
+   "tier": "decal"
+  },
+  "lushrockscar6": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar6",
+   "tier": "decal"
+  },
+  "lushrocksmudge": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar",
+   "tier": "decal"
+  },
+  "lushrocksmudge2": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar2",
+   "tier": "decal"
+  },
+  "lushrocksmudge3": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar3",
+   "tier": "decal"
+  },
+  "lushrocksmudge4": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar4",
+   "tier": "decal"
+  },
+  "lushrocksmudge5": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar5",
+   "tier": "decal"
+  },
+  "lushrocksmudge6": {
+   "height": 0,
+   "sprite": "lushrocks_gaf_lushrockscar6",
+   "tier": "decal"
+  },
+  "lushtree01": {
+   "height": 66,
+   "model": "tall-tree_gaf_talltree1",
+   "tier": "model3d"
+  },
+  "lushvent01": {
+   "height": 0,
+   "sprite": "lushvents_gaf_geovent01",
+   "tier": "decal"
+  },
+  "lushvent02": {
+   "height": 0,
+   "sprite": "lushvents_gaf_geovent02",
+   "tier": "decal"
+  },
+  "lushvent03": {
+   "height": 0,
+   "sprite": "lushvents_gaf_geovent03",
+   "tier": "decal"
+  },
+  "lushvine01": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushvine01",
+   "tier": "decal"
+  },
+  "lushvine02": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushvine02",
+   "tier": "decal"
+  },
+  "lushvine03": {
+   "height": 1,
+   "sprite": "lushfoliage_gaf_lushvine03",
+   "tier": "decal"
+  },
+  "manhole01": {
+   "height": 0,
+   "sprite": "urbanvent_gaf_urbanvent01",
+   "tier": "decal"
+  },
+  "manhole02": {
+   "height": 0,
+   "sprite": "urbanvent_gaf_urbanvent02",
+   "tier": "decal"
+  },
+  "manhole03": {
+   "height": 0,
+   "sprite": "urbanvent_gaf_urbanvent03",
+   "tier": "decal"
+  },
+  "marsaquaore1": {
+   "height": 0,
+   "sprite": "marsaquaore_gaf_marsaquaore1",
+   "tier": "decal"
+  },
+  "marsaquaore2": {
+   "height": 0,
+   "sprite": "marsaquaore_gaf_marsaquaore2",
+   "tier": "decal"
+  },
+  "marsaquaore3": {
+   "height": 0,
+   "sprite": "marsaquaore_gaf_marsaquaore3",
+   "tier": "decal"
+  },
+  "marsglyph01": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph02": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph03": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph04": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph05": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph06": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph07": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph08": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph09": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph10": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph11": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph12": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph13": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph14": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph15": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph16": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph17": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph18": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph19": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph20": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph21": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph22": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph23": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph24": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph25": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph26": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsglyph27": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_glyph01hold",
+   "tier": "decal"
+  },
+  "marsmetal01": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_metal01",
+   "tier": "decal"
+  },
+  "marsmetal02": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_metal02",
+   "tier": "decal"
+  },
+  "marsmetal03": {
+   "height": 0,
+   "sprite": "marsglyphs_gaf_metal03",
+   "tier": "decal"
+  },
+  "marsplant01": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant01",
+   "tier": "decal"
+  },
+  "marsplant01crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant01crisp",
+   "tier": "decal"
+  },
+  "marsplant01gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant01gone",
+   "tier": "decal"
+  },
+  "marsplant02": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant02",
+   "tier": "decal"
+  },
+  "marsplant02crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant02crisp",
+   "tier": "decal"
+  },
+  "marsplant02gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant02gone",
+   "tier": "decal"
+  },
+  "marsplant03": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant03",
+   "tier": "decal"
+  },
+  "marsplant03crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant03crisp",
+   "tier": "decal"
+  },
+  "marsplant03gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant03gone",
+   "tier": "decal"
+  },
+  "marsplant04": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant04",
+   "tier": "decal"
+  },
+  "marsplant04crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant04crisp",
+   "tier": "decal"
+  },
+  "marsplant04gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant04gone",
+   "tier": "decal"
+  },
+  "marsplant05": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant05",
+   "tier": "decal"
+  },
+  "marsplant05crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant05crisp",
+   "tier": "decal"
+  },
+  "marsplant05gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant05gone",
+   "tier": "decal"
+  },
+  "marsplant06": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant06",
+   "tier": "decal"
+  },
+  "marsplant06crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant06crisp",
+   "tier": "decal"
+  },
+  "marsplant06gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant06gone",
+   "tier": "decal"
+  },
+  "marsplant07": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant07",
+   "tier": "decal"
+  },
+  "marsplant07crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant07crisp",
+   "tier": "decal"
+  },
+  "marsplant07gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant07gone",
+   "tier": "decal"
+  },
+  "marsplant08": {
+   "height": 0,
+   "sprite": "marsplants_gaf_plant08",
+   "tier": "decal"
+  },
+  "marsplant08crisp": {
+   "height": 0,
+   "sprite": "marsplants2_gaf_plant08crisp",
+   "tier": "decal"
+  },
+  "marsplant08gone": {
+   "height": 0,
+   "sprite": "marsplants3_gaf_plant08gone",
+   "tier": "decal"
+  },
+  "marsrock01": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock01",
+   "tier": "decal"
+  },
+  "marsrock01gone": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock01gone",
+   "tier": "decal"
+  },
+  "marsrock01hit": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock01hit",
+   "tier": "decal"
+  },
+  "marsrock02": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock02",
+   "tier": "decal"
+  },
+  "marsrock03": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock03",
+   "tier": "decal"
+  },
+  "marsrock03scar": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock03goneshad",
+   "tier": "decal"
+  },
+  "marsrock04": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock04",
+   "tier": "decal"
+  },
+  "marsrock04gone": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock04gone",
+   "tier": "decal"
+  },
+  "marsrock05": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock05",
+   "tier": "decal"
+  },
+  "marsrock06": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock06",
+   "tier": "decal"
+  },
+  "marsrock06scar": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock06goneshad",
+   "tier": "decal"
+  },
+  "marsrock07": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock07",
+   "tier": "decal"
+  },
+  "marsrock08": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock08",
+   "tier": "decal"
+  },
+  "marsrock09": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock09",
+   "tier": "decal"
+  },
+  "marsrock10": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock10",
+   "tier": "decal"
+  },
+  "marsrock11": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock11",
+   "tier": "decal"
+  },
+  "marsrock11scar": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock11goneshad",
+   "tier": "decal"
+  },
+  "marsrock12": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock12",
+   "tier": "decal"
+  },
+  "marsrock13": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock13",
+   "tier": "decal"
+  },
+  "marsrock14": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock14",
+   "tier": "decal"
+  },
+  "marsrock15": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock15",
+   "tier": "decal"
+  },
+  "marsrock16": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock16",
+   "tier": "decal"
+  },
+  "marsrock17": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock17",
+   "tier": "decal"
+  },
+  "marsrock18": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock18",
+   "tier": "decal"
+  },
+  "marsrock19": {
+   "height": 4,
+   "sprite": "marsrocks_gaf_rock19",
+   "tier": "decal"
+  },
+  "marsrock20": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock20",
+   "tier": "decal"
+  },
+  "marsrock21": {
+   "height": 10,
+   "sprite": "marsrocks_gaf_rock21",
+   "tier": "decal"
+  },
+  "marsrock22": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock22",
+   "tier": "decal"
+  },
+  "marsrock23": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock23",
+   "tier": "decal"
+  },
+  "marsrock23scar": {
+   "height": 0,
+   "sprite": "marsrocks3_gaf_rock23goneshad",
+   "tier": "decal"
+  },
+  "marsrock24": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock24",
+   "tier": "decal"
+  },
+  "marsrock25": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock25",
+   "tier": "decal"
+  },
+  "marsrock26": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock26",
+   "tier": "decal"
+  },
+  "marsrock27": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock27",
+   "tier": "decal"
+  },
+  "marsrock28": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock28",
+   "tier": "decal"
+  },
+  "marsrock29": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock29",
+   "tier": "decal"
+  },
+  "marsrock30": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock30",
+   "tier": "decal"
+  },
+  "marsrock31": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock31",
+   "tier": "decal"
+  },
+  "marsrock32": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock32",
+   "tier": "decal"
+  },
+  "marsrock33": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock33",
+   "tier": "decal"
+  },
+  "marsrock34": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock34",
+   "tier": "decal"
+  },
+  "marsrock35": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock35",
+   "tier": "decal"
+  },
+  "marsrock36": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock36",
+   "tier": "decal"
+  },
+  "marsrock37": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock37",
+   "tier": "decal"
+  },
+  "marsrock38": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock38",
+   "tier": "decal"
+  },
+  "marsrock39": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock39",
+   "tier": "decal"
+  },
+  "marsrock40": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock40",
+   "tier": "decal"
+  },
+  "marsrock41": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock41",
+   "tier": "decal"
+  },
+  "marsrock42": {
+   "height": 10,
+   "sprite": "marsrocks2_gaf_rock42",
+   "tier": "decal"
+  },
+  "marsvent01": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent01",
+   "tier": "decal"
+  },
+  "marsvent02": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent02",
+   "tier": "decal"
+  },
+  "marsvent03": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent03",
+   "tier": "decal"
+  },
+  "marsvent04": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent04",
+   "tier": "decal"
+  },
+  "marsvent05": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent05",
+   "tier": "decal"
+  },
+  "marsvent06": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent06",
+   "tier": "decal"
+  },
+  "marsvent07": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent07",
+   "tier": "decal"
+  },
+  "marsvent08": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent08",
+   "tier": "decal"
+  },
+  "marsvent09": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent09",
+   "tier": "decal"
+  },
+  "marsvent10": {
+   "height": 0,
+   "sprite": "marsvents_gaf_vent10",
+   "tier": "decal"
+  },
+  "metaltower01": {
+   "height": 75,
+   "sprite": "towers_gaf_tower01",
+   "tier": "billboard"
+  },
+  "metaltower02": {
+   "height": 75,
+   "sprite": "towers_gaf_tower02",
+   "tier": "billboard"
+  },
+  "metaltower03": {
+   "height": 20,
+   "sprite": "towers_gaf_tower03",
+   "tier": "billboard"
+  },
+  "metaltower04": {
+   "height": 0,
+   "sprite": "towers_gaf_tower04",
+   "tier": "decal"
+  },
+  "metaltower05": {
+   "height": 0,
+   "sprite": "towers_gaf_tower05",
+   "tier": "decal"
+  },
+  "metaltower06": {
+   "height": 0,
+   "sprite": "towers_gaf_tower06",
+   "tier": "decal"
+  },
+  "metaltower07": {
+   "height": 0,
+   "sprite": "towers_gaf_tower07",
+   "tier": "decal"
+  },
+  "metaltower08": {
+   "height": 0,
+   "sprite": "towers_gaf_tower08",
+   "tier": "decal"
+  },
+  "metaltower09": {
+   "height": 10,
+   "sprite": "towers_gaf_tower09",
+   "tier": "decal"
+  },
+  "metaltower10": {
+   "height": 3,
+   "sprite": "towers_gaf_tower10",
+   "tier": "decal"
+  },
+  "metaltower11": {
+   "height": 0,
+   "sprite": "towers_gaf_tower11",
+   "tier": "decal"
+  },
+  "metaltower12": {
+   "height": 0,
+   "sprite": "towers_gaf_tower12",
+   "tier": "decal"
+  },
+  "metaltower13": {
+   "height": 75,
+   "sprite": "towers_gaf_tower13",
+   "tier": "billboard"
+  },
+  "metaltower14": {
+   "height": 75,
+   "sprite": "towers_gaf_tower14",
+   "tier": "billboard"
+  },
+  "metalvent01": {
+   "height": 0,
+   "sprite": "vents_gaf_vent01",
+   "tier": "decal"
+  },
+  "metalvent02": {
+   "height": 0,
+   "sprite": "vents_gaf_vent02",
+   "tier": "decal"
+  },
+  "metalvent03": {
+   "height": 0,
+   "sprite": "vents_gaf_vent03",
+   "tier": "decal"
+  },
+  "metalvent04": {
+   "height": 0,
+   "sprite": "vents_gaf_vent04",
+   "tier": "decal"
+  },
+  "metalvent05": {
+   "height": 0,
+   "sprite": "vents_gaf_vent05",
+   "tier": "decal"
+  },
+  "metalvent06": {
+   "height": 0,
+   "sprite": "vents_gaf_vent06",
+   "tier": "decal"
+  },
+  "mooncrater01": {
+   "height": 0,
+   "sprite": "mooncraters_gaf_crater01",
+   "tier": "decal"
+  },
+  "mooncrush10": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush11": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush12": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush13": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush14": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush15": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush16": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush17": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrush18": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush01",
+   "tier": "decal"
+  },
+  "mooncrush19": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush01",
+   "tier": "decal"
+  },
+  "mooncrusha": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush01",
+   "tier": "decal"
+  },
+  "mooncrushb": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush02",
+   "tier": "decal"
+  },
+  "mooncrushc": {
+   "height": 0,
+   "sprite": "mooncrush_gaf_rockcrush03",
+   "tier": "decal"
+  },
+  "moonmetal01": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metal01",
+   "tier": "decal"
+  },
+  "moonmetal02": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metal02",
+   "tier": "decal"
+  },
+  "moonmetal03": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metal03",
+   "tier": "decal"
+  },
+  "moonmetaldark01": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metaldark01",
+   "tier": "decal"
+  },
+  "moonmetaldark02": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metaldark02",
+   "tier": "decal"
+  },
+  "moonmetaldark03": {
+   "height": 0,
+   "sprite": "moonmetal_gaf_metaldark03",
+   "tier": "decal"
+  },
+  "moonrock01": {
+   "height": 2,
+   "sprite": "moonrocks2_gaf_rock01",
+   "tier": "decal"
+  },
+  "moonrock02": {
+   "height": 2,
+   "sprite": "moonrocks_gaf_rock02",
+   "tier": "decal"
+  },
+  "moonrock03": {
+   "height": 3,
+   "sprite": "moonrocks_gaf_rock03",
+   "tier": "decal"
+  },
+  "moonrock04": {
+   "height": 2,
+   "sprite": "moonrocks_gaf_rock04",
+   "tier": "decal"
+  },
+  "moonrock05": {
+   "height": 1,
+   "sprite": "moonrocks_gaf_rock05",
+   "tier": "decal"
+  },
+  "moonrock06": {
+   "height": 3,
+   "sprite": "moonrocks_gaf_rock06",
+   "tier": "decal"
+  },
+  "moonrock07": {
+   "height": 4,
+   "sprite": "moonrocks_gaf_rock07",
+   "tier": "decal"
+  },
+  "moonrock08": {
+   "height": 4,
+   "sprite": "moonrocks_gaf_rock08",
+   "tier": "decal"
+  },
+  "moonrock09": {
+   "height": 4,
+   "sprite": "moonrocks_gaf_rock09",
+   "tier": "decal"
+  },
+  "moonrock10": {
+   "height": 5,
+   "sprite": "moonrocks_gaf_rock10",
+   "tier": "decal"
+  },
+  "moonrock11": {
+   "height": 5,
+   "sprite": "moonrocks_gaf_rock11",
+   "tier": "decal"
+  },
+  "moonrock12": {
+   "height": 2,
+   "sprite": "moonrocks_gaf_rock12",
+   "tier": "decal"
+  },
+  "moonrock13": {
+   "height": 9,
+   "sprite": "moonrocks_gaf_rock13",
+   "tier": "decal"
+  },
+  "moonrock14": {
+   "height": 6,
+   "sprite": "moonrocks_gaf_rock14",
+   "tier": "decal"
+  },
+  "moonrock15": {
+   "height": 8,
+   "sprite": "moonrocks_gaf_rock15",
+   "tier": "decal"
+  },
+  "moonrock16": {
+   "height": 8,
+   "sprite": "moonrocks_gaf_rock16",
+   "tier": "decal"
+  },
+  "moonrock17": {
+   "height": 8,
+   "sprite": "moonrocks_gaf_rock17",
+   "tier": "decal"
+  },
+  "moonrock18": {
+   "height": 12,
+   "sprite": "moonrocks_gaf_rock18",
+   "tier": "decal"
+  },
+  "moonrock19": {
+   "height": 8,
+   "sprite": "moonrocks_gaf_rock19",
+   "tier": "decal"
+  },
+  "node003bscar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node003bscar",
+   "tier": "decal"
+  },
+  "node003dscar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node003dscar",
+   "tier": "decal"
+  },
+  "node005scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node005scar",
+   "tier": "decal"
+  },
+  "node006scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node006scar",
+   "tier": "decal"
+  },
+  "node010scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node010scar",
+   "tier": "decal"
+  },
+  "node012scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node012scar",
+   "tier": "decal"
+  },
+  "node013scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node013scar",
+   "tier": "decal"
+  },
+  "node015scar": {
+   "height": 0,
+   "sprite": "lavascars_gaf_node015scar",
+   "tier": "decal"
+  },
+  "palm01": {
+   "height": 46,
+   "model": "archipelago_gaf_palm01",
+   "tier": "model3d"
+  },
+  "palm01crisp": {
+   "height": 46,
+   "model": "archipelago_gaf_palm01crisp",
+   "tier": "model3d"
+  },
+  "palm02": {
+   "height": 54,
+   "model": "archipelago_gaf_palm02",
+   "tier": "model3d"
+  },
+  "palm02crisp": {
+   "height": 54,
+   "model": "archipelago_gaf_palm02crisp",
+   "tier": "model3d"
+  },
+  "palm03": {
+   "height": 55,
+   "model": "archipelago_gaf_palm03",
+   "tier": "model3d"
+  },
+  "palm03crisp": {
+   "height": 55,
+   "model": "archipelago_gaf_palm03crisp",
+   "tier": "model3d"
+  },
+  "palm04": {
+   "height": 54,
+   "model": "archipalms_gaf_palm04",
+   "tier": "model3d"
+  },
+  "palm04crisp": {
+   "height": 54,
+   "model": "archipalms_gaf_palm04crisp",
+   "tier": "model3d"
+  },
+  "palm05": {
+   "height": 56,
+   "model": "archipalms_gaf_palm05",
+   "tier": "model3d"
+  },
+  "palm05crisp": {
+   "height": 56,
+   "model": "archipalms_gaf_palm05crisp",
+   "tier": "model3d"
+  },
+  "palm06": {
+   "height": 66,
+   "sprite": "archipalms_gaf_palm06",
+   "tier": "billboard"
+  },
+  "palm06crisp": {
+   "height": 66,
+   "model": "archipalms_gaf_palm06crisp",
+   "tier": "model3d"
+  },
+  "pasta01": {
+   "height": 240,
+   "sprite": "statue_gaf_pasta",
+   "tier": "billboard"
+  },
+  "pastascar01": {
+   "height": 0,
+   "sprite": "statue_gaf_pastascar",
+   "tier": "decal"
+  },
+  "pipe01": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe01",
+   "tier": "decal"
+  },
+  "pipe01hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe01scar",
+   "tier": "decal"
+  },
+  "pipe02": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe02",
+   "tier": "decal"
+  },
+  "pipe02hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe02scar",
+   "tier": "decal"
+  },
+  "pipe03": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe03",
+   "tier": "decal"
+  },
+  "pipe03hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe03scar",
+   "tier": "decal"
+  },
+  "pipe04": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe04",
+   "tier": "decal"
+  },
+  "pipe04hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe04scar",
+   "tier": "decal"
+  },
+  "pipe05": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe05",
+   "tier": "decal"
+  },
+  "pipe05hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe05scar",
+   "tier": "decal"
+  },
+  "pipe06": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe06",
+   "tier": "decal"
+  },
+  "pipe06hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe06scar",
+   "tier": "decal"
+  },
+  "pipe07": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe07",
+   "tier": "decal"
+  },
+  "pipe07hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe07scar",
+   "tier": "decal"
+  },
+  "pipe08": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe08",
+   "tier": "decal"
+  },
+  "pipe08hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe08scar",
+   "tier": "decal"
+  },
+  "pipe09": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe09",
+   "tier": "decal"
+  },
+  "pipe09hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe09scar",
+   "tier": "decal"
+  },
+  "pipe10": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe10",
+   "tier": "decal"
+  },
+  "pipe10hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe10scar",
+   "tier": "decal"
+  },
+  "pipe11": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe11",
+   "tier": "decal"
+  },
+  "pipe11hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe11scar",
+   "tier": "decal"
+  },
+  "pipe12": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe12",
+   "tier": "decal"
+  },
+  "pipe12hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe12scar",
+   "tier": "decal"
+  },
+  "pipe13": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe13",
+   "tier": "decal"
+  },
+  "pipe13hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe13scar",
+   "tier": "decal"
+  },
+  "pipe14": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe14",
+   "tier": "decal"
+  },
+  "pipe14hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe14scar",
+   "tier": "decal"
+  },
+  "pipe15": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe15",
+   "tier": "decal"
+  },
+  "pipe15hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe15scar",
+   "tier": "decal"
+  },
+  "pipe16": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe16",
+   "tier": "decal"
+  },
+  "pipe16hole": {
+   "height": 0,
+   "sprite": "holes_gaf_pipe16scar",
+   "tier": "decal"
+  },
+  "pipe17": {
+   "height": 5,
+   "sprite": "pipes_gaf_pipe17",
+   "tier": "decal"
+  },
+  "rail01": {
+   "height": 200,
+   "sprite": "rails_gaf_rail01",
+   "tier": "billboard"
+  },
+  "rail02": {
+   "height": 200,
+   "sprite": "rails_gaf_rail02",
+   "tier": "billboard"
+  },
+  "rail03": {
+   "height": 200,
+   "sprite": "rails_gaf_rail03",
+   "tier": "billboard"
+  },
+  "rail04": {
+   "height": 200,
+   "sprite": "rails_gaf_rail04",
+   "tier": "billboard"
+  },
+  "rail05": {
+   "height": 200,
+   "sprite": "rails_gaf_rail05",
+   "tier": "billboard"
+  },
+  "rail06": {
+   "height": 200,
+   "sprite": "rails_gaf_rail06",
+   "tier": "billboard"
+  },
+  "rail07": {
+   "height": 200,
+   "sprite": "rails_gaf_rail07",
+   "tier": "billboard"
+  },
+  "rail08": {
+   "height": 200,
+   "sprite": "rails_gaf_rail08",
+   "tier": "billboard"
+  },
+  "rail09": {
+   "height": 200,
+   "sprite": "rails_gaf_rail09",
+   "tier": "billboard"
+  },
+  "rail10": {
+   "height": 200,
+   "sprite": "rails_gaf_rail10",
+   "tier": "billboard"
+  },
+  "rock": {
+   "height": 20,
+   "sprite": "rocks_gaf_rock1",
+   "tier": "billboard"
+  },
+  "rock01recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock01recscar",
+   "tier": "decal"
+  },
+  "rock02recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock02recscar",
+   "tier": "decal"
+  },
+  "rock02xrecscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock02xrecscar",
+   "tier": "decal"
+  },
+  "rock03recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock03recscar",
+   "tier": "decal"
+  },
+  "rock04recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock04recscar",
+   "tier": "decal"
+  },
+  "rock05": {
+   "height": 20,
+   "sprite": "rocks_gaf_greenrock05",
+   "tier": "billboard"
+  },
+  "rock05a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock05a",
+   "tier": "billboard"
+  },
+  "rock05b": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock05b",
+   "tier": "billboard"
+  },
+  "rock05recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock05recscar",
+   "tier": "decal"
+  },
+  "rock05xrecscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock05recscar",
+   "tier": "decal"
+  },
+  "rock06": {
+   "height": 20,
+   "sprite": "rocks_gaf_greenrock06",
+   "tier": "billboard"
+  },
+  "rock06a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock06a",
+   "tier": "billboard"
+  },
+  "rock06b": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock06b",
+   "tier": "billboard"
+  },
+  "rock07": {
+   "height": 10,
+   "sprite": "rocks_gaf_greenrock07",
+   "tier": "decal"
+  },
+  "rock07a": {
+   "height": 10,
+   "sprite": "rockshurt_gaf_rock07a",
+   "tier": "decal"
+  },
+  "rock07b": {
+   "height": 10,
+   "sprite": "rockshurt2_gaf_rock07b",
+   "tier": "decal"
+  },
+  "rock07recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock07recscar",
+   "tier": "decal"
+  },
+  "rock08": {
+   "height": 10,
+   "sprite": "rocks_gaf_greenrock08",
+   "tier": "decal"
+  },
+  "rock08a": {
+   "height": 10,
+   "sprite": "rockshurt_gaf_rock08a",
+   "tier": "decal"
+  },
+  "rock08b": {
+   "height": 10,
+   "sprite": "rockshurt2_gaf_rock08b",
+   "tier": "decal"
+  },
+  "rock08recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock08recscar",
+   "tier": "decal"
+  },
+  "rock09": {
+   "height": 10,
+   "sprite": "rocks_gaf_greenrock09",
+   "tier": "decal"
+  },
+  "rock09a": {
+   "height": 10,
+   "sprite": "rockshurt_gaf_rock09a",
+   "tier": "decal"
+  },
+  "rock09b": {
+   "height": 10,
+   "sprite": "rockshurt2_gaf_rock09b",
+   "tier": "decal"
+  },
+  "rock09recscar": {
+   "height": 0,
+   "sprite": "rockrecscars_gaf_rock09recscar",
+   "tier": "decal"
+  },
+  "rock10": {
+   "height": 10,
+   "sprite": "rocks_gaf_greenrock10",
+   "tier": "decal"
+  },
+  "rock10a": {
+   "height": 10,
+   "sprite": "rockshurt_gaf_rock10a",
+   "tier": "decal"
+  },
+  "rock11": {
+   "height": 7,
+   "sprite": "rocks_gaf_greenrock11",
+   "tier": "decal"
+  },
+  "rock11a": {
+   "height": 7,
+   "sprite": "rockshurt_gaf_rock11a",
+   "tier": "decal"
+  },
+  "rock12": {
+   "height": 7,
+   "sprite": "rocks_gaf_greenrock12",
+   "tier": "decal"
+  },
+  "rock12a": {
+   "height": 7,
+   "sprite": "rockshurt_gaf_rock12a",
+   "tier": "decal"
+  },
+  "rock13": {
+   "height": 7,
+   "sprite": "rocks_gaf_greenrock13",
+   "tier": "decal"
+  },
+  "rock13a": {
+   "height": 7,
+   "sprite": "rockshurt_gaf_rock13a",
+   "tier": "decal"
+  },
+  "rock13b": {
+   "height": 7,
+   "sprite": "rockshurt2_gaf_rock13b",
+   "tier": "decal"
+  },
+  "rock1a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock1a",
+   "tier": "billboard"
+  },
+  "rock2": {
+   "height": 20,
+   "sprite": "rocks_gaf_rock2",
+   "tier": "billboard"
+  },
+  "rock2a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock2a",
+   "tier": "billboard"
+  },
+  "rock2b": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock2b",
+   "tier": "billboard"
+  },
+  "rock3": {
+   "height": 20,
+   "sprite": "rocks_gaf_rock3",
+   "tier": "billboard"
+  },
+  "rock3a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock3a",
+   "tier": "billboard"
+  },
+  "rock3b": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock3b",
+   "tier": "billboard"
+  },
+  "rock4": {
+   "height": 20,
+   "sprite": "rocks_gaf_rock4",
+   "tier": "billboard"
+  },
+  "rock4a": {
+   "height": 20,
+   "sprite": "rockshurt_gaf_rock4a",
+   "tier": "billboard"
+  },
+  "rock4b": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock4b",
+   "tier": "billboard"
+  },
+  "rockgone01": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone01",
+   "tier": "decal"
+  },
+  "rockgone02": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone02",
+   "tier": "decal"
+  },
+  "rockgone03": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone03",
+   "tier": "decal"
+  },
+  "rockgone04": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone04",
+   "tier": "decal"
+  },
+  "rockgone05": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone05",
+   "tier": "decal"
+  },
+  "rockgone06": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone06",
+   "tier": "decal"
+  },
+  "rockgone07": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone07",
+   "tier": "decal"
+  },
+  "rockgone08": {
+   "height": 0,
+   "sprite": "rocksdead_gaf_rockgone08",
+   "tier": "decal"
+  },
+  "rockmetal": {
+   "height": 4,
+   "sprite": "rocks_gaf_rockmetal4",
+   "tier": "decal"
+  },
+  "rockmetal1": {
+   "height": 4,
+   "sprite": "rocks_gaf_rockmetal1",
+   "tier": "decal"
+  },
+  "rockmetal2": {
+   "height": 4,
+   "sprite": "rocks_gaf_rockmetal2",
+   "tier": "decal"
+  },
+  "rockmetal3": {
+   "height": 4,
+   "sprite": "rocks_gaf_rockmetal3",
+   "tier": "decal"
+  },
+  "rockteeth": {
+   "height": 20,
+   "sprite": "rockshurt2_gaf_rock4b",
+   "tier": "billboard"
+  },
+  "scar07": {
+   "height": 0,
+   "sprite": "scars_gaf_scar07",
+   "tier": "decal"
+  },
+  "shortsmudge": {
+   "height": 0,
+   "sprite": "short-tree_gaf_shortsmudge",
+   "tier": "decal"
+  },
+  "shortsmudge2": {
+   "height": 0,
+   "sprite": "short-tree_gaf_shortsmudge2",
+   "tier": "decal"
+  },
+  "shortsmudge3": {
+   "height": 0,
+   "sprite": "short-tree_gaf_shortsmudge3",
+   "tier": "decal"
+  },
+  "shrub1": {
+   "height": 4,
+   "sprite": "trees_gaf_shrubs1",
+   "tier": "decal"
+  },
+  "shrub2": {
+   "height": 4,
+   "sprite": "trees_gaf_shrubs2",
+   "tier": "decal"
+  },
+  "shrub3": {
+   "height": 4,
+   "sprite": "trees_gaf_shrubs3",
+   "tier": "decal"
+  },
+  "sl-rockscar1": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar1",
+   "tier": "decal"
+  },
+  "sl-rockscar2": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar2",
+   "tier": "decal"
+  },
+  "sl-rockscar3": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar3",
+   "tier": "decal"
+  },
+  "sl-rockscar4": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar4",
+   "tier": "decal"
+  },
+  "sl-rockscar5": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar5",
+   "tier": "decal"
+  },
+  "sl-rockscar6": {
+   "height": 0,
+   "sprite": "slaterocks2_gaf_sl-rockscar6",
+   "tier": "decal"
+  },
+  "sl-rocksmudge1": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar1",
+   "tier": "decal"
+  },
+  "sl-rocksmudge2": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar2",
+   "tier": "decal"
+  },
+  "sl-rocksmudge3": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar3",
+   "tier": "decal"
+  },
+  "sl-rocksmudge4": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar4",
+   "tier": "decal"
+  },
+  "sl-rocksmudge5": {
+   "height": 0,
+   "sprite": "slaterocks1_gaf_sl-rockscar5",
+   "tier": "decal"
+  },
+  "sl-rocksmudge6": {
+   "height": 0,
+   "sprite": "slaterocks2_gaf_sl-rockscar6",
+   "tier": "decal"
+  },
+  "slatemetal1": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein03",
+   "tier": "decal"
+  },
+  "slatemetal10": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein11",
+   "tier": "decal"
+  },
+  "slatemetal11": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein16",
+   "tier": "decal"
+  },
+  "slatemetal12": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein14",
+   "tier": "decal"
+  },
+  "slatemetal13": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein10",
+   "tier": "decal"
+  },
+  "slatemetal14": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein15",
+   "tier": "decal"
+  },
+  "slatemetal15": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein13",
+   "tier": "decal"
+  },
+  "slatemetal16": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein12",
+   "tier": "decal"
+  },
+  "slatemetal2": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein02",
+   "tier": "decal"
+  },
+  "slatemetal3": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein03",
+   "tier": "decal"
+  },
+  "slatemetal4": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein05",
+   "tier": "decal"
+  },
+  "slatemetal5": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein09",
+   "tier": "decal"
+  },
+  "slatemetal6": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein06",
+   "tier": "decal"
+  },
+  "slatemetal7": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein07",
+   "tier": "decal"
+  },
+  "slatemetal8": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein04",
+   "tier": "decal"
+  },
+  "slatemetal9": {
+   "height": 0,
+   "sprite": "slateveins_gaf_slatevein08",
+   "tier": "decal"
+  },
+  "slaterock01": {
+   "height": 18,
+   "sprite": "slaterocks1_gaf_sl-rock01",
+   "tier": "billboard"
+  },
+  "slaterock02": {
+   "height": 17,
+   "sprite": "slaterocks1_gaf_sl-rock02",
+   "tier": "billboard"
+  },
+  "slaterock03": {
+   "height": 26,
+   "sprite": "slaterocks1_gaf_sl-rock03",
+   "tier": "billboard"
+  },
+  "slaterock04": {
+   "height": 25,
+   "sprite": "slaterocks1_gaf_sl-rock04",
+   "tier": "billboard"
+  },
+  "slaterock05": {
+   "height": 50,
+   "sprite": "slaterocks1_gaf_sl-rock05",
+   "tier": "billboard"
+  },
+  "slaterock06": {
+   "height": 60,
+   "sprite": "slaterocks2_gaf_sl-rock06",
+   "tier": "billboard"
+  },
+  "slaterock07": {
+   "height": 62,
+   "sprite": "slaterocks2_gaf_sl-rock07",
+   "tier": "billboard"
+  },
+  "slaterock08": {
+   "height": 88,
+   "sprite": "slaterocks2_gaf_sl-rock08",
+   "tier": "billboard"
+  },
+  "slaterock09": {
+   "height": 70,
+   "sprite": "slaterocks2_gaf_sl-rock09",
+   "tier": "billboard"
+  },
+  "slatestrata01": {
+   "height": 94,
+   "sprite": "slatestrata_gaf_sl-strata01",
+   "tier": "billboard"
+  },
+  "slatestrata02": {
+   "height": 220,
+   "sprite": "slatestrata_gaf_sl-strata02",
+   "tier": "billboard"
+  },
+  "slatestrata03": {
+   "height": 350,
+   "sprite": "slatestrata_gaf_sl-strata03",
+   "tier": "billboard"
+  },
+  "slatestrata04": {
+   "height": 300,
+   "sprite": "slatestrata_gaf_sl-strata04",
+   "tier": "billboard"
+  },
+  "slatestrata05": {
+   "height": 200,
+   "sprite": "slatestrata_gaf_sl-strata05",
+   "tier": "billboard"
+  },
+  "slatestrata06": {
+   "height": 160,
+   "sprite": "slatestrata_gaf_sl-strata06",
+   "tier": "billboard"
+  },
+  "slatestrata07": {
+   "height": 80,
+   "sprite": "slatestrata_gaf_sl-strata07",
+   "tier": "billboard"
+  },
+  "slatevent01": {
+   "height": 0,
+   "sprite": "slatevents_gaf_slatevent1",
+   "tier": "decal"
+  },
+  "slatevent02": {
+   "height": 0,
+   "sprite": "slatevents_gaf_slatevent2",
+   "tier": "decal"
+  },
+  "slatevent03": {
+   "height": 0,
+   "sprite": "slatevents_gaf_slatevent3",
+   "tier": "decal"
+  },
+  "smudge01": {
+   "height": 0,
+   "sprite": "trees_gaf_smudge01",
+   "tier": "decal"
+  },
+  "smudge02": {
+   "height": 0,
+   "sprite": "trees_gaf_smudge02",
+   "tier": "decal"
+  },
+  "smudge03": {
+   "height": 0,
+   "sprite": "trees_gaf_smudge03",
+   "tier": "decal"
+  },
+  "smudge04": {
+   "height": 0,
+   "sprite": "trees_gaf_smudge04",
+   "tier": "decal"
+  },
+  "tallsmudge": {
+   "height": 0,
+   "sprite": "tall-tree_gaf_tallsmudge",
+   "tier": "decal"
+  },
+  "tallsmudge2": {
+   "height": 0,
+   "sprite": "tall-tree_gaf_tallsmudge2",
+   "tier": "decal"
+  },
+  "tree1": {
+   "height": 40,
+   "model": "trees_gaf_leaf1",
+   "tier": "model3d"
+  },
+  "tree1dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy",
+   "tier": "model3d"
+  },
+  "tree2": {
+   "height": 40,
+   "model": "trees_gaf_leaf2",
+   "tier": "model3d"
+  },
+  "tree2dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy2",
+   "tier": "model3d"
+  },
+  "tree3": {
+   "height": 40,
+   "model": "trees_gaf_leaf3",
+   "tier": "model3d"
+  },
+  "tree3dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy3",
+   "tier": "model3d"
+  },
+  "tree4": {
+   "height": 40,
+   "model": "trees_gaf_tree1",
+   "tier": "model3d"
+  },
+  "tree4dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy4",
+   "tier": "model3d"
+  },
+  "tree5": {
+   "height": 40,
+   "sprite": "trees_gaf_tree2",
+   "tier": "billboard"
+  },
+  "tree5dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy5",
+   "tier": "model3d"
+  },
+  "tree6": {
+   "height": 40,
+   "model": "trees_gaf_tree3",
+   "tier": "model3d"
+  },
+  "tree6dead": {
+   "height": 40,
+   "model": "trees_gaf_crispy6",
+   "tier": "model3d"
+  },
+  "tree7": {
+   "height": 40,
+   "model": "trees_gaf_tree3",
+   "tier": "model3d"
+  },
+  "truck01": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck01",
+   "tier": "billboard"
+  },
+  "truck02": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck02",
+   "tier": "billboard"
+  },
+  "truck03": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck03",
+   "tier": "billboard"
+  },
+  "truck04": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck04",
+   "tier": "billboard"
+  },
+  "truck05": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck05",
+   "tier": "billboard"
+  },
+  "truck06": {
+   "height": 55,
+   "sprite": "trucks_gaf_truck06",
+   "tier": "billboard"
+  },
+  "truck07": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck07",
+   "tier": "billboard"
+  },
+  "truck08": {
+   "height": 42,
+   "sprite": "trucks_gaf_truck08",
+   "tier": "billboard"
+  },
+  "tubertreesmudge": {
+   "height": 0,
+   "sprite": "tuber-tree_gaf_tubertreesmudge",
+   "tier": "decal"
+  },
+  "tubertreesmudge2": {
+   "height": 0,
+   "sprite": "tuber-tree_gaf_tubertreesmudge2",
+   "tier": "decal"
+  },
+  "wateraquaore1": {
+   "height": 4,
+   "sprite": "wateraquaore_gaf_wateraquaore1",
+   "tier": "decal"
+  },
+  "wateraquaore2": {
+   "height": 4,
+   "sprite": "wateraquaore_gaf_wateraquaore2",
+   "tier": "decal"
+  },
+  "wateraquaore3": {
+   "height": 4,
+   "sprite": "wateraquaore_gaf_wateraquaore3",
+   "tier": "decal"
+  },
+  "wetcrush22": {
+   "height": 0,
+   "sprite": "wetcrush_gaf_rockcrush22",
+   "tier": "decal"
+  },
+  "wetcrush22scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rockcrush22scar",
+   "tier": "decal"
+  },
+  "wetcrush32": {
+   "height": 0,
+   "sprite": "wetcrush_gaf_rockcrush32",
+   "tier": "decal"
+  },
+  "wetcrush32scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rockcrush32scar",
+   "tier": "decal"
+  },
+  "wetcrush33": {
+   "height": 0,
+   "sprite": "wetcrush_gaf_rockcrush33",
+   "tier": "decal"
+  },
+  "wetcrush33scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rockcrush33scar",
+   "tier": "decal"
+  },
+  "wetcrush43": {
+   "height": 0,
+   "sprite": "wetcrush_gaf_rockcrush43",
+   "tier": "decal"
+  },
+  "wetcrush74": {
+   "height": 0,
+   "sprite": "wetcrush_gaf_rockcrush74",
+   "tier": "decal"
+  },
+  "wetcrush74scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rockcrush74scar",
+   "tier": "decal"
+  },
+  "wetmetal01": {
+   "height": 0,
+   "sprite": "wetmetal_gaf_metal01",
+   "tier": "decal"
+  },
+  "wetmetal02": {
+   "height": 0,
+   "sprite": "wetmetal_gaf_metal02",
+   "tier": "decal"
+  },
+  "wetmetal03": {
+   "height": 0,
+   "sprite": "wetmetal_gaf_metal03",
+   "tier": "decal"
+  },
+  "wetrock01": {
+   "height": 31,
+   "sprite": "wetrocks_gaf_rock01",
+   "tier": "billboard"
+  },
+  "wetrock02": {
+   "height": 38,
+   "sprite": "wetrocks_gaf_rock02",
+   "tier": "billboard"
+  },
+  "wetrock03": {
+   "height": 26,
+   "sprite": "wetrocks_gaf_rock03",
+   "tier": "billboard"
+  },
+  "wetrock03scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock03scar",
+   "tier": "decal"
+  },
+  "wetrock04": {
+   "height": 67,
+   "sprite": "wetrocks_gaf_rock04",
+   "tier": "billboard"
+  },
+  "wetrock05": {
+   "height": 80,
+   "sprite": "wetrocks_gaf_rock05",
+   "tier": "billboard"
+  },
+  "wetrock06": {
+   "height": 57,
+   "sprite": "wetrocks_gaf_rock06",
+   "tier": "billboard"
+  },
+  "wetrock07": {
+   "height": 80,
+   "sprite": "wetrocks_gaf_rock07",
+   "tier": "billboard"
+  },
+  "wetrock08": {
+   "height": 32,
+   "sprite": "wetrocks_gaf_rock08",
+   "tier": "billboard"
+  },
+  "wetrock08scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock08scar",
+   "tier": "decal"
+  },
+  "wetrock09": {
+   "height": 60,
+   "sprite": "wetrocks_gaf_rock09",
+   "tier": "billboard"
+  },
+  "wetrock09scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock09scar",
+   "tier": "decal"
+  },
+  "wetrock10": {
+   "height": 1,
+   "sprite": "wetrocks_gaf_rock10",
+   "tier": "decal"
+  },
+  "wetrock10scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock10scar",
+   "tier": "decal"
+  },
+  "wetrock11": {
+   "height": 1,
+   "sprite": "wetrocks_gaf_rock11",
+   "tier": "decal"
+  },
+  "wetrock11scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock11scar",
+   "tier": "decal"
+  },
+  "wetrock12": {
+   "height": 15,
+   "sprite": "wetrocks_gaf_rock12",
+   "tier": "billboard"
+  },
+  "wetrock12scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock12scar",
+   "tier": "decal"
+  },
+  "wetrock13": {
+   "height": 112,
+   "sprite": "wetrocks_gaf_rock13",
+   "tier": "billboard"
+  },
+  "wetrock13scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock13scar",
+   "tier": "decal"
+  },
+  "wetrock14": {
+   "height": 80,
+   "sprite": "wetrocks_gaf_rock14",
+   "tier": "billboard"
+  },
+  "wetrock14scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock14scar",
+   "tier": "decal"
+  },
+  "wetrock15": {
+   "height": 45,
+   "sprite": "wetrocks_gaf_rock15",
+   "tier": "billboard"
+  },
+  "wetrock15scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock15scar",
+   "tier": "decal"
+  },
+  "wetrock16": {
+   "height": 20,
+   "sprite": "wetrocks_gaf_rock16",
+   "tier": "billboard"
+  },
+  "wetrock16scar": {
+   "height": 0,
+   "sprite": "wetscars_gaf_rock16scar",
+   "tier": "decal"
+  },
+  "wetvent01": {
+   "height": 0,
+   "sprite": "wetvents_gaf_vent01",
+   "tier": "decal"
+  },
+  "wetvent02": {
+   "height": 0,
+   "sprite": "wetvents_gaf_vent02",
+   "tier": "decal"
+  },
+  "wetvent03": {
+   "height": 0,
+   "sprite": "wetvents_gaf_vent03",
+   "tier": "decal"
+  },
+  "wetvent04": {
+   "height": 0,
+   "sprite": "wetvents_gaf_vent04",
+   "tier": "decal"
+  },
+  "wetvent06": {
+   "height": 0,
+   "sprite": "wetvents_gaf_vent06",
+   "tier": "decal"
+  },
+  "widget01": {
+   "height": 15,
+   "sprite": "machines_gaf_widget01",
+   "tier": "billboard"
+  },
+  "widget02": {
+   "height": 15,
+   "sprite": "machines_gaf_widget02",
+   "tier": "billboard"
+  },
+  "widget03": {
+   "height": 17,
+   "sprite": "machines_gaf_widget03",
+   "tier": "billboard"
+  },
+  "widget04": {
+   "height": 15,
+   "sprite": "machines_gaf_widget04",
+   "tier": "billboard"
+  },
+  "widget05": {
+   "height": 15,
+   "sprite": "machines_gaf_widget05",
+   "tier": "billboard"
+  },
+  "widget06": {
+   "height": 15,
+   "sprite": "machines_gaf_widget06",
+   "tier": "billboard"
+  },
+  "widget07": {
+   "height": 55,
+   "sprite": "machines_gaf_widget07",
+   "tier": "billboard"
+  },
+  "widget08": {
+   "height": 50,
+   "sprite": "machines_gaf_widget08",
+   "tier": "billboard"
+  },
+  "widget09": {
+   "height": 45,
+   "sprite": "machines_gaf_widget09",
+   "tier": "billboard"
+  },
+  "widget10": {
+   "height": 55,
+   "sprite": "machines_gaf_widget10",
+   "tier": "billboard"
+  },
+  "widget11": {
+   "height": 80,
+   "sprite": "machines_gaf_widget11",
+   "tier": "billboard"
+  },
+  "widget12": {
+   "height": 80,
+   "sprite": "machines_gaf_widget12",
+   "tier": "billboard"
+  },
+  "widget13": {
+   "height": 80,
+   "sprite": "machines_gaf_widget13",
+   "tier": "billboard"
+  },
+  "widget14": {
+   "height": 80,
+   "sprite": "machines_gaf_widget14",
+   "tier": "billboard"
+  },
+  "widget15": {
+   "height": 80,
+   "sprite": "machines_gaf_widget15",
+   "tier": "billboard"
+  },
+  "widget16": {
+   "height": 80,
+   "sprite": "machines_gaf_widget16",
+   "tier": "billboard"
+  },
+  "widget17": {
+   "height": 80,
+   "sprite": "machines_gaf_widget17",
+   "tier": "billboard"
+  },
+  "widget18": {
+   "height": 80,
+   "sprite": "machines_gaf_widget18",
+   "tier": "billboard"
+  },
+  "widget19": {
+   "height": 50,
+   "sprite": "statue_gaf_hygiene",
+   "tier": "billboard"
+  },
+  "widgetscar01": {
+   "height": 0,
+   "sprite": "machines_gaf_widgetscar01",
+   "tier": "decal"
+  },
+  "widgetscar02": {
+   "height": 0,
+   "sprite": "machines_gaf_widgetscar02",
+   "tier": "decal"
+  },
+  "widgetscar03": {
+   "height": 0,
+   "sprite": "machines_gaf_widgetscar03",
+   "tier": "decal"
+  },
+  "widgetscar05": {
+   "height": 0,
+   "sprite": "machines_gaf_widgetscar05",
+   "tier": "decal"
+  },
+  "widgetscar06": {
+   "height": 0,
+   "sprite": "machines_gaf_widgetscar06",
+   "tier": "decal"
+  }
+ },
+ "game": "totala"
+}

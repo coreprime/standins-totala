@@ -1,0 +1,15 @@
+{
+ "format": "coreprime-standins",
+ "formatVersion": 1,
+ "game": "totala",
+ "title": "Total Annihilation",
+ "featureIds": 970,
+ "tiers": {
+  "decal": 641,
+  "billboard": 268,
+  "model3d": 61
+ },
+ "models": 60,
+ "sprites": 848,
+ "contentHash": "sha256:729f22bcaf53800d1109099925503526545b9db0c8368ae333045df933c38f3e"
+}
